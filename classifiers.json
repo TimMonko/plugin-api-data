@@ -749,6 +749,8 @@
     "cytotoxicvision": {
       "name": "cytotoxicvision",
       "pypi_versions": [
+        "2.1.1",
+        "2.1.0",
         "2.0.0",
         "1.0.1",
         "1.0.0"
@@ -2080,6 +2082,7 @@
     "napari-ai-lab": {
       "name": "napari-ai-lab",
       "pypi_versions": [
+        "0.1.0a25",
         "0.1.0a24",
         "0.1.0a22",
         "0.1.0a21",
@@ -6511,6 +6514,7 @@
     "napari-qrcode-barcode-scanner": {
       "name": "napari-qrcode-barcode-scanner",
       "pypi_versions": [
+        "0.1.6",
         "0.1.5",
         "0.1.4",
         "0.1.3",
@@ -7284,6 +7288,7 @@
     "napari-skopkit": {
       "name": "napari-skopkit",
       "pypi_versions": [
+        "0.1.0.dev2",
         "0.1.0.dev1",
         "0.1.0.dev0"
       ]
@@ -9783,6 +9788,12 @@
         "0.0.3",
         "0.0.2",
         "0.0.1"
+      ]
+    },
+    "transiscope": {
+      "name": "TransiScope",
+      "pypi_versions": [
+        "2.0.0"
       ]
     },
     "ultrack": {

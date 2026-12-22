@@ -10,8 +10,8 @@
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2026-12-22T13:02:36Z",
-      "message": "Cite the archived 2.0.0 release and record verified publication links",
+      "date": "2026-12-22T16:42:38Z",
+      "message": "Match the PyPI badge to the cited 2.1.1 release",
       "author_name": "Babala",
       "author_login": "sthsci"
     }

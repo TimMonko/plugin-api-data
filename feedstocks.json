@@ -1,0 +1,2565 @@
+{
+  "refreshed": "2026-12-22T18:58:12.347977+00:00",
+  "packages": {
+    "acquifer-napari": {
+      "name": "acquifer-napari",
+      "maintainers": [
+        "jaimergp",
+        "LauLauThom"
+      ],
+      "teams": []
+    },
+    "affinder": {
+      "name": "affinder",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp",
+        "jni"
+      ],
+      "teams": []
+    },
+    "alveoleye": {
+      "name": "alveoleye",
+      "maintainers": [
+        "Joseph-Hirsh",
+        "nimne",
+        "shawshir",
+        "srhirsh"
+      ],
+      "teams": []
+    },
+    "anchor-droplet-chip": {
+      "name": "anchor-droplet-chip",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "arcos-gui": {
+      "name": "arcos-gui",
+      "maintainers": [
+        "bgraedel",
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "avidaq": {
+      "name": "avidaq",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "bbii-decon": {
+      "name": "bbii-decon",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "beetlesafari": {
+      "name": "beetlesafari",
+      "maintainers": [
+        "goanpeca",
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "blik": {
+      "name": "blik",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "brainglobe-napari-io": {
+      "name": "brainglobe-napari-io",
+      "maintainers": [
+        "adamltyson",
+        "alessandrofelder",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "brainglobe-segmentation": {
+      "name": "brainglobe-segmentation",
+      "maintainers": [
+        "adamltyson",
+        "alessandrofelder"
+      ],
+      "teams": []
+    },
+    "brainglobe-utils": {
+      "name": "brainglobe-utils",
+      "maintainers": [
+        "adamltyson",
+        "alessandrofelder"
+      ],
+      "teams": []
+    },
+    "brainreg": {
+      "name": "brainreg",
+      "maintainers": [
+        "adamltyson",
+        "alessandrofelder"
+      ],
+      "teams": []
+    },
+    "brainrender-napari": {
+      "name": "brainrender-napari",
+      "maintainers": [
+        "adamltyson",
+        "alessandrofelder",
+        "IgorTatarnikov",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "btrack": {
+      "name": "btrack",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "careamics-napari": {
+      "name": "careamics-napari",
+      "maintainers": [
+        "jdeschamps"
+      ],
+      "teams": []
+    },
+    "cellfinder": {
+      "name": "cellfinder",
+      "maintainers": [
+        "adamltyson",
+        "alessandrofelder",
+        "IgorTatarnikov"
+      ],
+      "teams": []
+    },
+    "cellpose-napari": {
+      "name": "cellpose-napari",
+      "maintainers": [
+        "carsen-stringer",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "darth-d": {
+      "name": "darth-d",
+      "maintainers": [
+        "goanpeca",
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "devbio-napari": {
+      "name": "devbio-napari",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "domb-napari": {
+      "name": "domb-napari",
+      "maintainers": [
+        "jaimergp",
+        "wisstock"
+      ],
+      "teams": []
+    },
+    "empanada-napari": {
+      "name": "empanada-napari",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "epitools": {
+      "name": "epitools",
+      "maintainers": [
+        "giuliapaci",
+        "goanpeca",
+        "jaimergp",
+        "Pablo1990"
+      ],
+      "teams": []
+    },
+    "generate-dense-patches": {
+      "name": "generate-dense-patches",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "grabber-ift": {
+      "name": "grabber-ift",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp",
+        "JoOkuma"
+      ],
+      "teams": []
+    },
+    "guanine-crystal-analysis": {
+      "name": "guanine-crystal-analysis",
+      "maintainers": [
+        "goanpeca",
+        "haesleinhuepf",
+        "marabuuu"
+      ],
+      "teams": []
+    },
+    "hesperos": {
+      "name": "hesperos",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "iacs-ipac-reader": {
+      "name": "iacs-ipac-reader",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "ilastik-napari": {
+      "name": "ilastik-napari",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "image-composer": {
+      "name": "image-composer",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "image-part-selecter": {
+      "name": "image-part-selecter",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "imaxt-multiscale-plugin": {
+      "name": "imaxt-multiscale-plugin",
+      "maintainers": [
+        "eddienko",
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "in-silico-fate-mapping": {
+      "name": "in-silico-fate-mapping",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp",
+        "JoOkuma"
+      ],
+      "teams": []
+    },
+    "koopa-viz": {
+      "name": "koopa-viz",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "label-creator": {
+      "name": "label-creator",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "large-image-viewer": {
+      "name": "large-image-viewer",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "layer-data-replace": {
+      "name": "layer-data-replace",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "micro-sam": {
+      "name": "micro_sam",
+      "maintainers": [
+        "anwai98",
+        "constantinpape"
+      ],
+      "teams": []
+    },
+    "misic-napari": {
+      "name": "misic-napari",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "morphometrics": {
+      "name": "morphometrics",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp",
+        "kevinyamauchi"
+      ],
+      "teams": []
+    },
+    "morphometrics-engine": {
+      "name": "morphometrics-engine",
+      "maintainers": [
+        "goanpeca",
+        "haesleinhuepf",
+        "jaimergp",
+        "kevinyamauchi"
+      ],
+      "teams": []
+    },
+    "movement": {
+      "name": "movement",
+      "maintainers": [
+        "adamltyson",
+        "lochhh",
+        "niksirbi",
+        "sfmig"
+      ],
+      "teams": []
+    },
+    "napari": {
+      "name": "napari",
+      "maintainers": [
+        "brisvag",
+        "Czaki",
+        "DragaDoncila",
+        "jaimergp",
+        "jni",
+        "kephale",
+        "TimMonko"
+      ],
+      "teams": []
+    },
+    "napari-3d-counter": {
+      "name": "napari-3d-counter",
+      "maintainers": [
+        "jaimergp",
+        "pnewstein"
+      ],
+      "teams": []
+    },
+    "napari-3d-ortho-viewer": {
+      "name": "napari-3d-ortho-viewer",
+      "maintainers": [
+        "gatoniel",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-accelerated-pixel-and-object-classification": {
+      "name": "napari-accelerated-pixel-and-object-classification",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-affinities": {
+      "name": "napari-affinities",
+      "maintainers": [
+        "pattonw"
+      ],
+      "teams": []
+    },
+    "napari-aicsimageio": {
+      "name": "napari-aicsimageio",
+      "maintainers": [
+        "evamaxfield",
+        "jaimergp",
+        "tlambert03"
+      ],
+      "teams": []
+    },
+    "napari-aideveloper": {
+      "name": "napari-aideveloper",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-allencell-annotator": {
+      "name": "napari-allencell-annotator",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-allencell-segmenter": {
+      "name": "napari-allencell-segmenter",
+      "maintainers": [
+        "jaimergp",
+        "yrkim98"
+      ],
+      "teams": []
+    },
+    "napari-amdtrk": {
+      "name": "napari-amdtrk",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-animated-gif-io": {
+      "name": "napari-animated-gif-io",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-animation": {
+      "name": "napari-animation",
+      "maintainers": [
+        "alisterburt",
+        "jaimergp",
+        "jni",
+        "sofroniewn"
+      ],
+      "teams": []
+    },
+    "napari-annotate": {
+      "name": "napari-annotate",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-annotation-project": {
+      "name": "napari-annotation-project",
+      "maintainers": [
+        "guiwitz",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-annotator": {
+      "name": "napari-annotator",
+      "maintainers": [
+        "jaimergp",
+        "loicsauteur"
+      ],
+      "teams": []
+    },
+    "napari-annotatorj": {
+      "name": "napari-annotatorj",
+      "maintainers": [
+        "jaimergp",
+        "spreka"
+      ],
+      "teams": []
+    },
+    "napari-aphid": {
+      "name": "napari-aphid",
+      "maintainers": [
+        "hereariim",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-arboretum": {
+      "name": "napari-arboretum",
+      "maintainers": [
+        "jaimergp",
+        "quantumjot"
+      ],
+      "teams": []
+    },
+    "napari-assistant": {
+      "name": "napari-assistant",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-bbox": {
+      "name": "napari-bbox",
+      "maintainers": [
+        "bauerdavid",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-bfio": {
+      "name": "napari-bfio",
+      "maintainers": [
+        "jaimergp",
+        "sameeul"
+      ],
+      "teams": []
+    },
+    "napari-bigfish": {
+      "name": "napari-bigfish",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-bigwarp": {
+      "name": "napari-bigwarp",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-bil-data-viewer": {
+      "name": "napari-bil-data-viewer",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-bio-sample-data": {
+      "name": "napari-bio-sample-data",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-bioformats": {
+      "name": "napari-bioformats",
+      "maintainers": [
+        "psobolewskiPhD",
+        "tlambert03"
+      ],
+      "teams": []
+    },
+    "napari-bioimageio": {
+      "name": "napari-bioimageio",
+      "maintainers": [
+        "jaimergp",
+        "oeway"
+      ],
+      "teams": []
+    },
+    "napari-bleach-correct": {
+      "name": "napari-bleach-correct",
+      "maintainers": [
+        "jaimergp",
+        "marx-alex"
+      ],
+      "teams": []
+    },
+    "napari-blender-bridge": {
+      "name": "napari-blender-bridge",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-blob-detection": {
+      "name": "napari-blob-detection",
+      "maintainers": [
+        "andy-sweet",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-blossom": {
+      "name": "napari-blossom",
+      "maintainers": [
+        "hereariim",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-boardgame-maker": {
+      "name": "napari-boardgame-maker",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-boids": {
+      "name": "napari-boids",
+      "maintainers": [
+        "jaimergp",
+        "leoguignard"
+      ],
+      "teams": []
+    },
+    "napari-boxmanager": {
+      "name": "napari-boxmanager",
+      "maintainers": [
+        "jaimergp",
+        "mstabrin"
+      ],
+      "teams": []
+    },
+    "napari-brainbow-diagnose": {
+      "name": "napari-brainbow-diagnose",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-brightness-contrast": {
+      "name": "napari-brightness-contrast",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-brushsettings": {
+      "name": "napari-brushsettings",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-bud-cell-segmenter": {
+      "name": "napari-bud-cell-segmenter",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-buds": {
+      "name": "napari-buds",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-caphid": {
+      "name": "napari-caphid",
+      "maintainers": [
+        "hereariim",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-ccp4map": {
+      "name": "napari-ccp4map",
+      "maintainers": [
+        "biberger",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-cell-centroid-annotator": {
+      "name": "napari-cell-centroid-annotator",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-cellseg3d": {
+      "name": "napari-cellseg3d",
+      "maintainers": [
+        "C-Achard",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-clipboard": {
+      "name": "napari-clipboard",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-clusters-plotter": {
+      "name": "napari-clusters-plotter",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp",
+        "jo-mueller",
+        "lazigu",
+        "zoccoler"
+      ],
+      "teams": []
+    },
+    "napari-compressed-labels-io": {
+      "name": "napari-compressed-labels-io",
+      "maintainers": [
+        "DragaDoncila",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-conidie": {
+      "name": "napari-conidie",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-console": {
+      "name": "napari-console",
+      "maintainers": [
+        "czaki",
+        "jni"
+      ],
+      "teams": [
+        "conda-forge/napari"
+      ]
+    },
+    "napari-convpaint": {
+      "name": "napari-convpaint",
+      "maintainers": [
+        "guiwitz",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-correct-drift": {
+      "name": "napari-correct-drift",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-crop": {
+      "name": "napari-crop",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp",
+        "zoccoler"
+      ],
+      "teams": []
+    },
+    "napari-cryofibsem-monitor": {
+      "name": "napari-cryofibsem-monitor",
+      "maintainers": [
+        "jaimergp",
+        "jojoelfe"
+      ],
+      "teams": []
+    },
+    "napari-cupy-image-processing": {
+      "name": "napari-cupy-image-processing",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-cursor-tracker": {
+      "name": "napari-cursor-tracker",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-curtain": {
+      "name": "napari-curtain",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-czann-segment": {
+      "name": "napari-czann-segment",
+      "maintainers": [
+        "jaimergp",
+        "sebi06"
+      ],
+      "teams": []
+    },
+    "napari-czifile2": {
+      "name": "napari-czifile2",
+      "maintainers": [
+        "jaimergp",
+        "jwindhager"
+      ],
+      "teams": []
+    },
+    "napari-deeplabcut": {
+      "name": "napari-deeplabcut",
+      "maintainers": [
+        "jaimergp",
+        "jeylau"
+      ],
+      "teams": []
+    },
+    "napari-deepmeta": {
+      "name": "napari-deepmeta",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-deepspot": {
+      "name": "napari-deepspot",
+      "maintainers": [
+        "ebouilhol",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-dexp": {
+      "name": "napari-dexp",
+      "maintainers": [
+        "jaimergp",
+        "JoOkuma"
+      ],
+      "teams": []
+    },
+    "napari-dv": {
+      "name": "napari-dv",
+      "maintainers": [
+        "jaimergp",
+        "tlambert03"
+      ],
+      "teams": []
+    },
+    "napari-dvid": {
+      "name": "napari-dvid",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-dzi-zarr": {
+      "name": "napari-dzi-zarr",
+      "maintainers": [
+        "jaimergp",
+        "manzt"
+      ],
+      "teams": []
+    },
+    "napari-elementary-numpy-operations": {
+      "name": "napari-elementary-numpy-operations",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-em-reader": {
+      "name": "napari-em-reader",
+      "maintainers": [
+        "brisvag",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-emd": {
+      "name": "napari-emd",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-error-reporter": {
+      "name": "napari-error-reporter",
+      "maintainers": [
+        "jaimergp",
+        "tlambert03"
+      ],
+      "teams": []
+    },
+    "napari-feature-classifier": {
+      "name": "napari-feature-classifier",
+      "maintainers": [
+        "jaimergp",
+        "jluethi"
+      ],
+      "teams": []
+    },
+    "napari-features": {
+      "name": "napari-features",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-features-selector": {
+      "name": "napari-features-selector",
+      "maintainers": [
+        "jaimergp",
+        "kumar-sanjeeev"
+      ],
+      "teams": []
+    },
+    "napari-filament-annotator": {
+      "name": "napari-filament-annotator",
+      "maintainers": [
+        "amedyukhina",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-filaments": {
+      "name": "napari-filaments",
+      "maintainers": [
+        "hanjinliu",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-file-watcher": {
+      "name": "napari-file-watcher",
+      "maintainers": [
+        "jaimergp",
+        "xcasas"
+      ],
+      "teams": []
+    },
+    "napari-folder-browser": {
+      "name": "napari-folder-browser",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-gemspa": {
+      "name": "napari-gemspa",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-generic-simulator": {
+      "name": "napari-generic-simulator",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-geojson": {
+      "name": "napari-geojson",
+      "maintainers": [
+        "psobolewskiPhD",
+        "tdmorello"
+      ],
+      "teams": [
+        "conda-forge/napari"
+      ]
+    },
+    "napari-griottes": {
+      "name": "napari-griottes",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-gruvbox": {
+      "name": "napari-gruvbox",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-h5": {
+      "name": "napari-h5",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-hdf5-labels-io": {
+      "name": "napari-hdf5-labels-io",
+      "maintainers": [
+        "dlesmesl",
+        "jaimergp",
+        "pranjaldhole"
+      ],
+      "teams": []
+    },
+    "napari-help": {
+      "name": "napari-help",
+      "maintainers": [
+        "brisvag",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-hierarchical": {
+      "name": "napari-hierarchical",
+      "maintainers": [
+        "jaimergp",
+        "jwindhager"
+      ],
+      "teams": []
+    },
+    "napari-hough-circle-detector": {
+      "name": "napari-hough-circle-detector",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-image-stacker": {
+      "name": "napari-image-stacker",
+      "maintainers": [
+        "jaimergp",
+        "RobAnKo"
+      ],
+      "teams": []
+    },
+    "napari-imagej": {
+      "name": "napari-imagej",
+      "maintainers": [
+        "ctrueden",
+        "elevans",
+        "gselzer",
+        "hinerm"
+      ],
+      "teams": []
+    },
+    "napari-imaris-loader": {
+      "name": "napari-imaris-loader",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-imc": {
+      "name": "napari-imc",
+      "maintainers": [
+        "jaimergp",
+        "jwindhager"
+      ],
+      "teams": []
+    },
+    "napari-imsmicrolink": {
+      "name": "napari-imsmicrolink",
+      "maintainers": [
+        "jaimergp",
+        "nhpatterson"
+      ],
+      "teams": []
+    },
+    "napari-indices": {
+      "name": "napari-indices",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-ip-workflow": {
+      "name": "napari-ip-workflow",
+      "maintainers": [
+        "jaimergp",
+        "jayunruh"
+      ],
+      "teams": []
+    },
+    "napari-ism": {
+      "name": "napari-ism",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-itk-io": {
+      "name": "napari-itk-io",
+      "maintainers": [
+        "jaimergp",
+        "thewtex"
+      ],
+      "teams": []
+    },
+    "napari-j": {
+      "name": "napari-j",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-kics": {
+      "name": "napari-kics",
+      "maintainers": [
+        "a-ludi",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-label-interpolator": {
+      "name": "napari-label-interpolator",
+      "maintainers": [
+        "brisvag",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-labelimg4classification": {
+      "name": "napari-labelimg4classification",
+      "maintainers": [
+        "hiroalchem",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-labeling": {
+      "name": "napari-labeling",
+      "maintainers": [
+        "jaimergp",
+        "tomburke-rse"
+      ],
+      "teams": []
+    },
+    "napari-labelling-assistant": {
+      "name": "napari-labelling-assistant",
+      "maintainers": [
+        "jaimergp",
+        "pranjaldhole"
+      ],
+      "teams": []
+    },
+    "napari-labelprop": {
+      "name": "napari-labelprop",
+      "maintainers": [
+        "jaimergp",
+        "nathandecaux"
+      ],
+      "teams": []
+    },
+    "napari-labels-overlap": {
+      "name": "napari-labels-overlap",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-large-image-importer": {
+      "name": "napari-large-image-importer",
+      "maintainers": [
+        "hiroalchem"
+      ],
+      "teams": []
+    },
+    "napari-layer-details-display": {
+      "name": "napari-layer-details-display",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-layer-table": {
+      "name": "napari-layer-table",
+      "maintainers": [
+        "cudmore",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-lazy-openslide": {
+      "name": "napari-lazy-openslide",
+      "maintainers": [
+        "jaimergp",
+        "manzt"
+      ],
+      "teams": []
+    },
+    "napari-lf": {
+      "name": "napari-lf",
+      "maintainers": [
+        "gschlafly",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-live-recording": {
+      "name": "napari-live-recording",
+      "maintainers": [
+        "jacopoabramo",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-locan": {
+      "name": "napari-locan",
+      "maintainers": [
+        "sdoose"
+      ],
+      "teams": []
+    },
+    "napari-locpix": {
+      "name": "napari-locpix",
+      "maintainers": [
+        "jaimergp",
+        "oubino"
+      ],
+      "teams": []
+    },
+    "napari-macrokit": {
+      "name": "napari-macrokit",
+      "maintainers": [
+        "hanjinliu",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-manual-transforms": {
+      "name": "napari-manual-transforms",
+      "maintainers": [
+        "jaimergp",
+        "tlambert03"
+      ],
+      "teams": []
+    },
+    "napari-mat-file-reader": {
+      "name": "napari-mat-file-reader",
+      "maintainers": [
+        "jaimergp",
+        "rjlopez2"
+      ],
+      "teams": []
+    },
+    "napari-mat-images": {
+      "name": "napari-mat-images",
+      "maintainers": [
+        "hectormz",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-math": {
+      "name": "napari-math",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-matplotlib": {
+      "name": "napari-matplotlib",
+      "maintainers": [
+        "dstansby",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-mclabel": {
+      "name": "napari-mclabel",
+      "maintainers": [
+        "jaimergp",
+        "jonasutz"
+      ],
+      "teams": []
+    },
+    "napari-medical-image-formats": {
+      "name": "napari-medical-image-formats",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-melt-pool-tracker": {
+      "name": "napari-melt-pool-tracker",
+      "maintainers": [
+        "faymanns",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-merge-stardist-masks": {
+      "name": "napari-merge-stardist-masks",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-meshio": {
+      "name": "napari-meshio",
+      "maintainers": [
+        "GenevieveBuckley",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-metadata": {
+      "name": "napari-metadata",
+      "maintainers": [
+        "carlosmariorr",
+        "TimMonko"
+      ],
+      "teams": [
+        "conda-forge/napari"
+      ]
+    },
+    "napari-metroid": {
+      "name": "napari-metroid",
+      "maintainers": [
+        "jaimergp",
+        "zoccoler"
+      ],
+      "teams": []
+    },
+    "napari-micromanager": {
+      "name": "napari-micromanager",
+      "maintainers": [
+        "jaimergp",
+        "tlambert03"
+      ],
+      "teams": []
+    },
+    "napari-microscope": {
+      "name": "napari-microscope",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-microtubule-analyzer": {
+      "name": "napari-microtubule-analyzer",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-molecule-reader": {
+      "name": "napari-molecule-reader",
+      "maintainers": [
+        "brisvag",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-morphodynamics": {
+      "name": "napari-morphodynamics",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-mouse-controls": {
+      "name": "napari-mouse-controls",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-mrcfile-handler": {
+      "name": "napari-mrcfile-handler",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-mrcfile-reader": {
+      "name": "napari-mrcfile-reader",
+      "maintainers": [
+        "alisterburt",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-multitask": {
+      "name": "napari-multitask",
+      "maintainers": [
+        "hanjinliu",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-mzarr": {
+      "name": "napari-mzarr",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-n2v": {
+      "name": "napari-n2v",
+      "maintainers": [
+        "jaimergp",
+        "jdeschamps",
+        "tomburke-rse"
+      ],
+      "teams": []
+    },
+    "napari-napari": {
+      "name": "napari-napari",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-nasa-samples": {
+      "name": "napari-nasa-samples",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-nd-annotator": {
+      "name": "napari-nd-annotator",
+      "maintainers": [
+        "bauerdavid",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-nd-cropper": {
+      "name": "napari-nd-cropper",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-nd2-folder-viewer": {
+      "name": "napari-nd2-folder-viewer",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-ndev": {
+      "name": "napari-ndev",
+      "maintainers": [
+        "jaimergp",
+        "TimMonko"
+      ],
+      "teams": []
+    },
+    "napari-ndtiffs": {
+      "name": "napari-ndtiffs",
+      "maintainers": [
+        "jaimergp",
+        "tlambert03"
+      ],
+      "teams": []
+    },
+    "napari-nibabel": {
+      "name": "napari-nibabel",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-nifti": {
+      "name": "napari-nifti",
+      "maintainers": [
+        "jaimergp",
+        "Karol-G"
+      ],
+      "teams": []
+    },
+    "napari-nikon-nd2": {
+      "name": "napari-nikon-nd2",
+      "maintainers": [
+        "cwood1967",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-nlm": {
+      "name": "napari-nlm",
+      "maintainers": [
+        "jaimergp",
+        "maweigert"
+      ],
+      "teams": []
+    },
+    "napari-nyxus": {
+      "name": "napari-nyxus",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-obj": {
+      "name": "napari-obj",
+      "maintainers": [
+        "jaimergp",
+        "leoguignard"
+      ],
+      "teams": []
+    },
+    "napari-omaas": {
+      "name": "napari-omaas",
+      "maintainers": [
+        "jaimergp",
+        "rjlopez2"
+      ],
+      "teams": []
+    },
+    "napari-ome-zarr": {
+      "name": "napari-ome-zarr",
+      "maintainers": [
+        "jaimergp",
+        "jburel",
+        "jo-mueller",
+        "joshmoore",
+        "will-moore"
+      ],
+      "teams": []
+    },
+    "napari-omero": {
+      "name": "napari-omero",
+      "maintainers": [
+        "jaimergp",
+        "jo-mueller",
+        "psobolewskiPhD",
+        "tlambert03"
+      ],
+      "teams": []
+    },
+    "napari-organoid-counter": {
+      "name": "napari-organoid-counter",
+      "maintainers": [
+        "christinab12",
+        "francesco-campi",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-owncloud": {
+      "name": "napari-owncloud",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-parallel": {
+      "name": "napari-parallel",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-patchcreator": {
+      "name": "napari-patchcreator",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-pdf-reader": {
+      "name": "napari-pdf-reader",
+      "maintainers": [
+        "jaimergp",
+        "krentzd"
+      ],
+      "teams": []
+    },
+    "napari-pdr-reader": {
+      "name": "napari-pdr-reader",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-phasors": {
+      "name": "napari-phasors",
+      "maintainers": [
+        "bruno-pannunzio"
+      ],
+      "teams": []
+    },
+    "napari-philow": {
+      "name": "napari-philow",
+      "maintainers": [
+        "hiroalchem",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-picasso": {
+      "name": "napari-picasso",
+      "maintainers": [
+        "jaimergp",
+        "krpandit"
+      ],
+      "teams": []
+    },
+    "napari-plot": {
+      "name": "napari-plot",
+      "maintainers": [
+        "jaimergp",
+        "lukasz-migas"
+      ],
+      "teams": []
+    },
+    "napari-plot-profile": {
+      "name": "napari-plot-profile",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-plugin-search": {
+      "name": "napari-plugin-search",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-pointslayer-projection": {
+      "name": "napari-pointslayer-projection",
+      "maintainers": [
+        "gatoniel",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-power-spectrum": {
+      "name": "napari-power-spectrum",
+      "maintainers": [
+        "GiorgiaTortora",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-power-widgets": {
+      "name": "napari-power-widgets",
+      "maintainers": [
+        "hanjinliu",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-pram": {
+      "name": "napari-pram",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-process-points-and-surfaces": {
+      "name": "napari-process-points-and-surfaces",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-proofread-brainbow": {
+      "name": "napari-proofread-brainbow",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-properties-plotter": {
+      "name": "napari-properties-plotter",
+      "maintainers": [
+        "brisvag",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-properties-viewer": {
+      "name": "napari-properties-viewer",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-psf-analysis": {
+      "name": "napari-psf-analysis",
+      "maintainers": [
+        "jaimergp",
+        "tibuch"
+      ],
+      "teams": []
+    },
+    "napari-psf-simulator": {
+      "name": "napari-psf-simulator",
+      "maintainers": [
+        "andreabassi78",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-pssr": {
+      "name": "napari-pssr",
+      "maintainers": [
+        "jaimergp",
+        "pattonw"
+      ],
+      "teams": []
+    },
+    "napari-pyclesperanto-assistant": {
+      "name": "napari-pyclesperanto-assistant",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-pymeshlab": {
+      "name": "napari-pymeshlab",
+      "maintainers": [
+        "goanpeca",
+        "zacsimile"
+      ],
+      "teams": []
+    },
+    "napari-pystackreg": {
+      "name": "napari-pystackreg",
+      "maintainers": [
+        "glichtner",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-qrcode": {
+      "name": "napari-qrcode",
+      "maintainers": [
+        "jaimergp",
+        "kephale"
+      ],
+      "teams": []
+    },
+    "napari-rembg": {
+      "name": "napari-rembg",
+      "maintainers": [
+        "jaimergp",
+        "MalloryWittwer"
+      ],
+      "teams": []
+    },
+    "napari-result-stack": {
+      "name": "napari-result-stack",
+      "maintainers": [
+        "hanjinliu",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-rioxarray": {
+      "name": "napari-rioxarray",
+      "maintainers": [
+        "AndrewAnnex",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-roi": {
+      "name": "napari-roi",
+      "maintainers": [
+        "jaimergp",
+        "jwindhager"
+      ],
+      "teams": []
+    },
+    "napari-roi-registration": {
+      "name": "napari-roi-registration",
+      "maintainers": [
+        "GiorgiaTortora",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-sam": {
+      "name": "napari-sam",
+      "maintainers": [
+        "jaimergp",
+        "Karol-G"
+      ],
+      "teams": []
+    },
+    "napari-sam4is": {
+      "name": "napari-sam4is",
+      "maintainers": [
+        "hiroalchem",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-sc3d-viewer": {
+      "name": "napari-sc3d-viewer",
+      "maintainers": [
+        "jaimergp",
+        "leoguignard"
+      ],
+      "teams": []
+    },
+    "napari-script-editor": {
+      "name": "napari-script-editor",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-sdeconv": {
+      "name": "napari-sdeconv",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-seedseg": {
+      "name": "napari-seedseg",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-segment": {
+      "name": "napari-segment",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-segment-anything": {
+      "name": "napari-segment-anything",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-segment-blobs-and-things-with-membranes": {
+      "name": "napari-segment-blobs-and-things-with-membranes",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-serialcellpose": {
+      "name": "napari-serialcellpose",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-sif-reader": {
+      "name": "napari-sif-reader",
+      "maintainers": [
+        "jaimergp",
+        "rjlopez2"
+      ],
+      "teams": []
+    },
+    "napari-sift-registration": {
+      "name": "napari-sift-registration",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-signal-selector": {
+      "name": "napari-signal-selector",
+      "maintainers": [
+        "jaimergp",
+        "zoccoler"
+      ],
+      "teams": []
+    },
+    "napari-sim-processor": {
+      "name": "napari-sim-processor",
+      "maintainers": [
+        "andreabassi78",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-simpleannotate": {
+      "name": "napari-simpleannotate",
+      "maintainers": [
+        "hiroalchem",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-simpleitk-image-processing": {
+      "name": "napari-simpleitk-image-processing",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-skimage": {
+      "name": "napari-skimage",
+      "maintainers": [
+        "guiwitz"
+      ],
+      "teams": []
+    },
+    "napari-skimage-regionprops": {
+      "name": "napari-skimage-regionprops",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-solarized": {
+      "name": "napari-solarized",
+      "maintainers": [
+        "aganders3",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-spacetx-explorer": {
+      "name": "napari-spacetx-explorer",
+      "maintainers": [
+        "jaimergp",
+        "sebgoti"
+      ],
+      "teams": []
+    },
+    "napari-spatial-omics": {
+      "name": "napari-spatial-omics",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-spatialdata": {
+      "name": "napari-spatialdata",
+      "maintainers": [
+        "giovp",
+        "jaimergp",
+        "LucaMarconato",
+        "melonora"
+      ],
+      "teams": []
+    },
+    "napari-splinedist": {
+      "name": "napari-splinedist",
+      "maintainers": [
+        "DerThorsten",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-splineit": {
+      "name": "napari-splineit",
+      "maintainers": [
+        "DerThorsten",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-spreadsheet": {
+      "name": "napari-spreadsheet",
+      "maintainers": [
+        "hanjinliu",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-stable-diffusion": {
+      "name": "napari-stable-diffusion",
+      "maintainers": [
+        "jaimergp",
+        "kephale"
+      ],
+      "teams": []
+    },
+    "napari-steinpose": {
+      "name": "napari-steinpose",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-stl-exporter": {
+      "name": "napari-stl-exporter",
+      "maintainers": [
+        "jaimergp",
+        "jo-mueller"
+      ],
+      "teams": []
+    },
+    "napari-stracking": {
+      "name": "napari-stracking",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-stress": {
+      "name": "napari-stress",
+      "maintainers": [
+        "jaimergp",
+        "jo-mueller"
+      ],
+      "teams": []
+    },
+    "napari-subboxer": {
+      "name": "napari-subboxer",
+      "maintainers": [
+        "alisterburt",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-superres": {
+      "name": "napari-superres",
+      "maintainers": [
+        "jaimergp",
+        "RoccoDAnt"
+      ],
+      "teams": []
+    },
+    "napari-svg": {
+      "name": "napari-svg",
+      "maintainers": [
+        "jni",
+        "sofroniewn"
+      ],
+      "teams": [
+        "conda-forge/napari"
+      ]
+    },
+    "napari-tabu": {
+      "name": "napari-tabu",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-text-layer": {
+      "name": "napari-text-layer",
+      "maintainers": [
+        "hanjinliu",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-tiff": {
+      "name": "napari-tiff",
+      "maintainers": [
+        "DragaDoncila",
+        "jni",
+        "psobolewskiPhD"
+      ],
+      "teams": [
+        "conda-forge/napari"
+      ]
+    },
+    "napari-tiledb-bioimg": {
+      "name": "napari-tiledb-bioimg",
+      "maintainers": [
+        "jaimergp",
+        "ktsitsi",
+        "Shelnutt2"
+      ],
+      "teams": []
+    },
+    "napari-tiler": {
+      "name": "napari-tiler",
+      "maintainers": [
+        "jaimergp",
+        "tdmorello"
+      ],
+      "teams": []
+    },
+    "napari-time-series-plotter": {
+      "name": "napari-time-series-plotter",
+      "maintainers": [
+        "Chris-N-K",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-time-slicer": {
+      "name": "napari-time-slicer",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-timeseries-opener-plugin": {
+      "name": "napari-timeseries-opener-plugin",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-timestamper": {
+      "name": "napari-timestamper",
+      "maintainers": [
+        "bgraedel"
+      ],
+      "teams": []
+    },
+    "napari-tissuumaps": {
+      "name": "napari-tissuumaps",
+      "maintainers": [
+        "jaimergp",
+        "npielawski"
+      ],
+      "teams": []
+    },
+    "napari-tomocube-data-viewer": {
+      "name": "napari-tomocube-data-viewer",
+      "maintainers": [
+        "ehgus",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-tomotwin": {
+      "name": "napari-tomotwin",
+      "maintainers": [
+        "jaimergp",
+        "thorstenwagner"
+      ],
+      "teams": []
+    },
+    "napari-trackpy": {
+      "name": "napari-trackpy",
+      "maintainers": [
+        "rhoitink"
+      ],
+      "teams": []
+    },
+    "napari-tracks-reader": {
+      "name": "napari-tracks-reader",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-trait2d": {
+      "name": "napari-trait2d",
+      "maintainers": [
+        "jacopoabramo",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-turing": {
+      "name": "napari-turing",
+      "maintainers": [
+        "jaimergp",
+        "leoguignard"
+      ],
+      "teams": []
+    },
+    "napari-tyssue": {
+      "name": "napari-tyssue",
+      "maintainers": [
+        "jaimergp",
+        "kephale"
+      ],
+      "teams": []
+    },
+    "napari-ufish": {
+      "name": "napari-ufish",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-ui-tracer": {
+      "name": "napari-ui-tracer",
+      "maintainers": [
+        "dalthviz"
+      ],
+      "teams": []
+    },
+    "napari-unicell": {
+      "name": "napari-unicell",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-update-checker": {
+      "name": "napari-update-checker",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-validate-random-label-predictions": {
+      "name": "napari-validate-random-label-predictions",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-vedo-bridge": {
+      "name": "napari-vedo-bridge",
+      "maintainers": [
+        "jaimergp",
+        "jo-mueller"
+      ],
+      "teams": []
+    },
+    "napari-vesicles-segmentation": {
+      "name": "napari-vesicles-segmentation",
+      "maintainers": [
+        "alexisjapas",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-video": {
+      "name": "napari_video",
+      "maintainers": [
+        "jaimergp",
+        "postpop"
+      ],
+      "teams": []
+    },
+    "napari-vodex": {
+      "name": "napari-vodex",
+      "maintainers": [
+        "jaimergp",
+        "LemonJust"
+      ],
+      "teams": []
+    },
+    "napari-workflow-inspector": {
+      "name": "napari-workflow-inspector",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-workflow-optimizer": {
+      "name": "napari-workflow-optimizer",
+      "maintainers": [
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-workshop-browser": {
+      "name": "napari-workshop-browser",
+      "maintainers": [
+        "jaimergp",
+        "kephale"
+      ],
+      "teams": []
+    },
+    "napari-wsi": {
+      "name": "napari-wsi",
+      "maintainers": [
+        "jaimergp",
+        "pmplewa"
+      ],
+      "teams": []
+    },
+    "napari-yapic-prediction": {
+      "name": "napari-yapic-prediction",
+      "maintainers": [
+        "jaimergp",
+        "pranjaldhole"
+      ],
+      "teams": []
+    },
+    "napari-yolov5": {
+      "name": "napari-yolov5",
+      "maintainers": [
+        "jaimergp",
+        "rdemets"
+      ],
+      "teams": []
+    },
+    "napari-zelda": {
+      "name": "napari-zelda",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "napari-zulip": {
+      "name": "napari-zulip",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "natari": {
+      "name": "natari",
+      "maintainers": [
+        "goanpeca",
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "nfinder": {
+      "name": "nfinder",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp",
+        "santi-rodriguez"
+      ],
+      "teams": []
+    },
+    "offset-subtraction": {
+      "name": "offset-subtraction",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "okapi-em": {
+      "name": "okapi-em",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "ome-zarrpari": {
+      "name": "ome-zarrpari",
+      "maintainers": [
+        "dstansby"
+      ],
+      "teams": []
+    },
+    "palmari": {
+      "name": "palmari",
+      "maintainers": [
+        "goanpeca",
+        "hippover",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "partial-aligner": {
+      "name": "partial-aligner",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp",
+        "MBPhys",
+        "RobAnKo"
+      ],
+      "teams": []
+    },
+    "partseg": {
+      "name": "partseg",
+      "maintainers": [
+        "Czaki",
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "partseg-smfish": {
+      "name": "partseg-smfish",
+      "maintainers": [
+        "Czaki"
+      ],
+      "teams": []
+    },
+    "platelet-unet-watershed": {
+      "name": "platelet-unet-watershed",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp",
+        "jni"
+      ],
+      "teams": []
+    },
+    "platymatch": {
+      "name": "platymatch",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "psfmodels": {
+      "name": "psfmodels",
+      "maintainers": [
+        "jaimergp",
+        "tlambert03"
+      ],
+      "teams": []
+    },
+    "pycudadecon": {
+      "name": "pycudadecon",
+      "maintainers": [
+        "tlambert03",
+        "zbarry"
+      ],
+      "teams": []
+    },
+    "recorder-napari": {
+      "name": "recorder-napari",
+      "maintainers": [
+        "jaimergp",
+        "mattersoflight",
+        "talonchandler"
+      ],
+      "teams": []
+    },
+    "redlionfish": {
+      "name": "redlionfish",
+      "maintainers": [
+        "perdigao1"
+      ],
+      "teams": []
+    },
+    "set-calibration": {
+      "name": "set-calibration",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "skan": {
+      "name": "skan",
+      "maintainers": [
+        "jni"
+      ],
+      "teams": []
+    },
+    "smo": {
+      "name": "smo",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp",
+        "maurosilber"
+      ],
+      "teams": []
+    },
+    "snouty-viewer": {
+      "name": "snouty-viewer",
+      "maintainers": [
+        "aelefebv",
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "spots-in-yeasts": {
+      "name": "spots-in-yeasts",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "stardist-napari": {
+      "name": "stardist-napari",
+      "maintainers": [
+        "jaimergp",
+        "maweigert",
+        "uschmidt83"
+      ],
+      "teams": []
+    },
+    "the-segmentation-game": {
+      "name": "the-segmentation-game",
+      "maintainers": [
+        "goanpeca",
+        "haesleinhuepf",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "tootapari": {
+      "name": "tootapari",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp",
+        "kephale"
+      ],
+      "teams": []
+    },
+    "vessel-express-napari": {
+      "name": "vessel-express-napari",
+      "maintainers": [
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "vollseg-napari": {
+      "name": "vollseg-napari",
+      "maintainers": [
+        "jaimergp",
+        "kapoorlab"
+      ],
+      "teams": []
+    },
+    "vollseg-napari-mtrack": {
+      "name": "vollseg-napari-mtrack",
+      "maintainers": [
+        "jaimergp",
+        "kapoorlab"
+      ],
+      "teams": []
+    },
+    "waver": {
+      "name": "waver",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp",
+        "sofroniewn"
+      ],
+      "teams": []
+    },
+    "workshop-demo": {
+      "name": "workshop-demo",
+      "maintainers": [
+        "DragaDoncila",
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "world2data": {
+      "name": "world2data",
+      "maintainers": [
+        "goanpeca",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "yt-napari": {
+      "name": "yt-napari",
+      "maintainers": [
+        "chrishavlin",
+        "jaimergp"
+      ],
+      "teams": []
+    },
+    "zarpaint": {
+      "name": "zarpaint",
+      "maintainers": [
+        "jaimergp",
+        "jni"
+      ],
+      "teams": []
+    }
+  }
+}
