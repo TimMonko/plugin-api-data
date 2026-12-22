@@ -3,25 +3,25 @@
   "activity": {
     "default_branch": "develop",
     "open_issues": 11,
-    "pull_requests": 12,
+    "pull_requests": 11,
     "forks": 10,
     "stars": 40,
     "watchers": 1,
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2026-12-21T13:42:42Z",
-      "message": "ci: [pre-commit.ci] pre-commit autoupdate (#1523)",
-      "author_name": "pre-commit-ci[bot]",
-      "author_login": "pre-commit-ci[bot]"
+      "date": "2026-12-22T13:05:43Z",
+      "message": "test: [Automatic] Constraints upgrades: `imageio`, `napari`, `platformdirs`, `simpleitk`, `xlsxwriter` (#1526)",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]"
     }
   },
   "coverage": {
-    "hits": 30759,
+    "hits": 30764,
     "lines": 32973,
-    "ratio": 93.28,
-    "commit": "78099e649beee354fb6674e21fce9fad7bbd54e1",
-    "date": "2026-12-21T13:42:42Z",
+    "ratio": 93.3,
+    "commit": "a65021dd24cbafd3ab6eb959501f4e86338e9750",
+    "date": "2026-12-22T13:05:43Z",
     "branch": "develop"
   }
 }

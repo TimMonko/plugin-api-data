@@ -746,6 +746,14 @@
         "1.0.0b1"
       ]
     },
+    "cytotoxicvision": {
+      "name": "cytotoxicvision",
+      "pypi_versions": [
+        "2.0.0",
+        "1.0.1",
+        "1.0.0"
+      ]
+    },
     "darth-d": {
       "name": "darth-d",
       "pypi_versions": [
@@ -1781,6 +1789,7 @@
     "myopari": {
       "name": "myopari",
       "pypi_versions": [
+        "1.0.7",
         "1.0.6",
         "1.0.5",
         "1.0.4",
