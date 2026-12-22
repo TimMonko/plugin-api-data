@@ -1,0 +1,991 @@
+{
+  "acquifer-napari": {
+    "noarch": "ac7a42a0c6d82f6f92d2bab15783a8466507d9b4b5662c6d934d7485b06d8e27"
+  },
+  "affinder": {
+    "noarch": "4e5ca16989689d8e018e31b071d882938c8d0980c3620d93e6e1497e8dfb1301"
+  },
+  "alveoleye": {
+    "noarch": "94883a322896309a49a56f6c9d8918fed176418588fd7ed0981b90057cd8cf96"
+  },
+  "anchor-droplet-chip": {
+    "noarch": "4df85c393192786ec798c33cb5adb87d5a1ccb238b32f01c6037ca8369867a86"
+  },
+  "arcos-gui": {
+    "noarch": "318e3ef72a3e3235d68809978208bf6a521b5dccb04269b2abb6ab11394214ad"
+  },
+  "avidaq": {
+    "noarch": "4351fd866f3c7d3cb5c521a949c322c4c419315e39e651b57943099dfa986f48"
+  },
+  "bbii-decon": {
+    "noarch": "68b1928cdf797a15faa7e7dd47b2fb8d1a9acc8c56d0ea1d7f467f41fe896c85"
+  },
+  "beetlesafari": {
+    "noarch": "d93b752f4e84f434245aa9865dbbd55e8e5ae66acf5caad241b01834b8d58872"
+  },
+  "blik": {
+    "noarch": "7b174e8634b5c0db71dfabf9226ae7b0f0c394e016a208e3b1fd85402fbf32b5"
+  },
+  "brainglobe-napari-io": {
+    "noarch": "f05af217892445a2e725368ac71cf6e346f502a27a3f7efb575ecda89cc34413"
+  },
+  "brainglobe-segmentation": {
+    "noarch": "64f8fb7ac760e2b7afc25faa3de865ff5326450b5ded6c4fce4dc40228c69876"
+  },
+  "brainglobe-utils": {
+    "noarch": "ee52839b524cbc47a29c87151773e0312564769fa5d6a3862e2a79a3a943aea1"
+  },
+  "brainreg": {
+    "noarch": "6b4a241b486ffcf041219f55a1068b674f3c34cb9d9f92aed5b034193604b0b3"
+  },
+  "brainrender-napari": {
+    "noarch": "840f30f99ba901877fc5323b2c240788e6e51da025c49cd16336496025f3ceb5"
+  },
+  "btrack": {
+    "linux-64": "d84732546815efa0fb5c21d7ff517bdae045e8d1b82b888c86c4a506dce65f4d",
+    "osx-64": "cfe4f05918f324fb256b65d17c8c68734ebe0b9913555772386b87bbd8bae606"
+  },
+  "careamics-napari": {
+    "noarch": "e8f31e7054c3cfcd8ac4666a085e4643f8a2a9a144e61181dd8b3c8a44a34267"
+  },
+  "cellfinder": {
+    "noarch": "cbd8a22711653f6e1c67eabdd2ff2ad66229a62596d1ce667d5fa4f1f0c6f9ec"
+  },
+  "cellpose-napari": {
+    "noarch": "b19e6caefd9f4ad821d4905521ea8a5ac806cc52475e90279ce35e67b45dd263"
+  },
+  "darth-d": {
+    "noarch": "734517873d1092667fcdb0b13ade57dfa117e188abe9d43c13bf99af120ab7a4"
+  },
+  "devbio-napari": {
+    "noarch": "170d289cab744b75b919c91f5fbd8b72f94585e558e398cc92c6390389b0487c"
+  },
+  "domb-napari": {
+    "noarch": "a3e3500bea0adaecabe0474a88dc26db7ae934da526a2a943d267f5ea3451159"
+  },
+  "empanada-napari": {
+    "noarch": "4b41f146a91dc02073d0a4d11d6e7ac8fd98d6ed772ccfb37ba0b134f54857a7"
+  },
+  "epitools": {
+    "noarch": "419982ff1867a9e872b32c4e4257916330be13086a06b98935a40c6ddca9ac19"
+  },
+  "generate-dense-patches": {
+    "noarch": "2f701233699d5e0e0901fe312d0d8867ec8290409af128da2c1215daacefe58b"
+  },
+  "grabber-ift": {
+    "noarch": "01488b2244ab2dc0f7b860669b6dbc9668d6c4f43a2bd241da37030ac561a8bc"
+  },
+  "guanine-crystal-analysis": {
+    "noarch": "bb77ed9f52a92b939b161f80928af539f2cc11cbe0397e1f400d469565d5f10f"
+  },
+  "hesperos": {
+    "noarch": "565f3ff9d4a7487928c2e58464091415cc6d3cd0bf2565420e92f46afcc77b5b"
+  },
+  "iacs-ipac-reader": {
+    "noarch": "4568b81f4121d52654b8d936f54c7d58d6c8b0b27463374310bb18ae6580f45f"
+  },
+  "ilastik-napari": {
+    "noarch": "22d48f80a04460baf3f8e1d6669f41b33273e6c7429da1d5eae0d5c32129b8fa"
+  },
+  "image-composer": {
+    "noarch": "9da252c07a8af7e41cc88d267b6df5db949cd6924cdd89c89b03125e0dc46362"
+  },
+  "image-part-selecter": {
+    "noarch": "aca83d02f9da2c6d3bd825dedd6db420319ed88de403a20ab28df05b8e27353a"
+  },
+  "imaxt-multiscale-plugin": {
+    "noarch": "09eb4f52c06d567628aa85466102bb9f5ed88cef63dca1de7fd9f9d953b053b7"
+  },
+  "in-silico-fate-mapping": {
+    "noarch": "faa91e519b4ce9527d8b35b4e2806615afd7da60553d2ce8b3a86f6e33b6a0ca"
+  },
+  "koopa-viz": {
+    "noarch": "36f800c7e280ef911157684381cdc081315a76a4ebf1616e87d57d75dd536cf3"
+  },
+  "label-creator": {
+    "noarch": "9f4c17fbc162e1a25c162a48c00655e814fbdbc45595f9abda1d32434bef2e4f"
+  },
+  "large-image-viewer": {
+    "noarch": "5f29960fb82d5ddc31129526a026c5b2b0494558b8ea17f40b53d098fa947fec"
+  },
+  "layer-data-replace": {
+    "noarch": "56b4f3faba97b37d57a4799aac54772dd502c83032db8b575a9d603199673760"
+  },
+  "micro_sam": {
+    "noarch": "7f712d87ed8a205f2e82b342c61ebeca9babd59991c4a9445a84484e4bf511d9"
+  },
+  "misic-napari": {
+    "noarch": "51ce06e99af52a5ef7019a58815cdbee9c5b13ff08c499c0d989a9dff6ace0b9"
+  },
+  "morphometrics": {
+    "linux-64": "017f1be29d35d7c3a16522454a889e74ceae21fb1f64970fd855f4c1df6b8d47",
+    "osx-64": "bd3b11d0ed81cfcae8c3f5f5284a6f61f177bebfbdb21a58be93dc4d1cd4014a",
+    "win-64": "8f36764395836217e4d411b9d9fca7519ac26e49884103af59869a0cd16a11dc"
+  },
+  "morphometrics-engine": {
+    "noarch": "4ee534475570e911d05e1ba7d8670d15986f470cc6cdaf5f3ae00512a4f1d45d"
+  },
+  "movement": {
+    "noarch": "07f099d9bc743e200ff6c21dbfbb8deba02f8d3fdad471550ec8261df8e1ac3a"
+  },
+  "napari": {
+    "noarch": "871a7e3d3da8c6881a5fdef73365f629e6192758101e9a9f233dec238537cead"
+  },
+  "napari-3d-counter": {
+    "noarch": "b5ea56d6b5ed38b51853930f07b8d96370feefd0ad02edc890f72d23bf8afbcb"
+  },
+  "napari-3d-ortho-viewer": {
+    "noarch": "d4e76d32fcfc81794afd5704c5805947d55906b606c09555fea7d62c98bd5282"
+  },
+  "napari-accelerated-pixel-and-object-classification": {
+    "noarch": "3c915141eb22662c5865ddf05a47247d4eb6c3d2c2d281c96cb73a639262d54f"
+  },
+  "napari-affinities": {
+    "noarch": "0c4fc351f8ede8f8ca345dd3ec7c188c52b278285940a3b4b28e657dad3bd029"
+  },
+  "napari-aicsimageio": {
+    "noarch": "cce1b16da7eb07f6ccb7eb4598dc62e719a7d5a05b69f25ad5f632fa7f59c331"
+  },
+  "napari-aideveloper": {
+    "noarch": "d94b32a058c7417a940f9c998dc5dd99c90e3f5edcb8c3aee996fc470fc34a35"
+  },
+  "napari-allencell-annotator": {
+    "noarch": "cdb43e73dea671df436181a97e7ad70d153dd6f096b61c7df632fc2153d656ee"
+  },
+  "napari-allencell-segmenter": {
+    "noarch": "99c152db5a3f7b591fdf6958ce60d85326c567251a339b37b194ac6ed1a78035"
+  },
+  "napari-amdtrk": {
+    "noarch": "8f7c50c869121e7463121e97c3a5d5f18c9c7c36c7354c3873c1e349f5cadcb5"
+  },
+  "napari-animated-gif-io": {
+    "noarch": "e0abf3227f593fd57198020d40b5c8ea8792048f443ce72377f77a1317633742"
+  },
+  "napari-animation": {
+    "noarch": "1e63b1a4d0a546c2573a37c9a9b31e76ca1fd5c982ea7bf730a4433c76d5f9bc"
+  },
+  "napari-annotate": {
+    "noarch": "b6136b7dc967101e04e0f178896ed5e1ca490298cc9d34332e094e2b8d8d56b3"
+  },
+  "napari-annotation-project": {
+    "noarch": "7bb99809c4fd64f8fb2c2a1c148cd22ad5daf1cdd831987546c816a5fa93e112"
+  },
+  "napari-annotator": {
+    "noarch": "294a9d053d95798509911e913b034bc738dd626d34b6312b185a4b21a0f92aec"
+  },
+  "napari-annotatorj": {
+    "noarch": "6c9ecddca34ed2e1f6fd91f9a7f547a727c035920f257ea8d81f7f57166461a7"
+  },
+  "napari-aphid": {
+    "noarch": "99a9a98da57ed2e243e2f32aeb3f1702e371bda05442c7835c370afd5b3b0c1c"
+  },
+  "napari-arboretum": {
+    "noarch": "846a816e770dbae54582500cffbe8ec1f5fb5414720fa5fdb79a1ca1980d0837"
+  },
+  "napari-assistant": {
+    "noarch": "ca08fb34853004f70c89c7e997e0fb83055f894cef67f65bccb38884b8e8d89e"
+  },
+  "napari-bbox": {
+    "noarch": "44c93e5d2cb381ac1e2667588370065505ce672aa93e922f3dda26a18e288740"
+  },
+  "napari-bfio": {
+    "noarch": "3dd6950c365ddf0eb1379d3b7b517a15444a187f60f85a53986f4c22e1ae7dbc"
+  },
+  "napari-bigfish": {
+    "noarch": "a2c66dc52ae3463286c735167502c71b572a1f0b71ead6c7ab3d369fe28b8df7"
+  },
+  "napari-bigwarp": {
+    "noarch": "900f7735f898661a265d63bea6d7f0e1770108e9627a22de6c582ec7026f3c90"
+  },
+  "napari-bil-data-viewer": {
+    "noarch": "edd01eb66712540ce3d1c07849ca43207b4de2599f6c3e5355761468b498d9cf"
+  },
+  "napari-bio-sample-data": {
+    "noarch": "12c6e7f0ebccc398c5397893028f21d653f8ecebab7f907ead3dfcf2e66def9a"
+  },
+  "napari-bioformats": {
+    "noarch": "c7e95f1750becbd16f74bc88fa39ee52e4c09f2c6d0f26aaee8a0d313923f7ec"
+  },
+  "napari-bioimageio": {
+    "noarch": "313aaa841375dd3c9a6086cc568474776354716d1caaaaabe297f82875a05345"
+  },
+  "napari-bleach-correct": {
+    "noarch": "8cf3878d76f9b057c7ac46c505b40df4b598b689b643feeacad8f4cfc164da70"
+  },
+  "napari-blender-bridge": {
+    "noarch": "a605f8d0560715c101d8ba2f6432c6cabccf328e11065d57e85c059cd9002fa8"
+  },
+  "napari-blob-detection": {
+    "noarch": "227cca9c8a5b94cad9c5770e60e28fd82a7a4091dcda9f699e7f9e22c65605d8"
+  },
+  "napari-blossom": {
+    "noarch": "923e2acd86fa927215848349f10fd25bb626157c1aca4d952dd05817e17a0440"
+  },
+  "napari-boardgame-maker": {
+    "noarch": "d26360488d467d0d91f09c8f1bae5c8d3a5c74c46baf692b6bb71f37c191fe88"
+  },
+  "napari-boids": {
+    "noarch": "85fa804d6f1f206ad1ecf2aec098e9f51b4acb57e173ceb5dd7341661322b041"
+  },
+  "napari-boxmanager": {
+    "noarch": "a2058824259e32debad218483d826685d86d79ab8d18a38d63ae944d6353717a"
+  },
+  "napari-brainbow-diagnose": {
+    "noarch": "1c259d8c826fc1640afaa76410f3e94d02fe644812bc387e59d16b906c295f87"
+  },
+  "napari-brightness-contrast": {
+    "noarch": "54dbf64dbefb4ff1d76ec4220423d4fc9e73e465191e92151d7794614cca476a"
+  },
+  "napari-brushsettings": {
+    "noarch": "506af6230fe1ad600a421e8e9fe678121f1fb1b8b96a0269ff7859cd2baa776a"
+  },
+  "napari-bud-cell-segmenter": {
+    "noarch": "945374ed1608c4f35ba52c4c0060a822430923e0c08090b08ee81235e10e420f"
+  },
+  "napari-buds": {
+    "noarch": "96ec7e139cd48ec099a357aa8020e76efb55db9618b3f54d58bcf36b502eb6f4"
+  },
+  "napari-caphid": {
+    "noarch": "57e5104c43b975acaf0aaa88e6039d057ec247492819e6871af50b47ac551196"
+  },
+  "napari-ccp4map": {
+    "noarch": "929cd283c744ec639fff9d91424a7e9a9ed5589e9a9c04e853b8f247e6e6a144"
+  },
+  "napari-cell-centroid-annotator": {
+    "noarch": "8ec11d66af53fcefb9d0ec6cde416d2751cb58bde7ae4c7790eb39bf9aafec83"
+  },
+  "napari-cellseg3d": {
+    "noarch": "93a24b8ad9e4bf448f033de183c1b88052fb6fab60255cccea904a05e2f656e9"
+  },
+  "napari-clipboard": {
+    "noarch": "723388e9ef7e16020efb593c65d36d94a4fdf0c854bdeb9fceee76b05f222e5f"
+  },
+  "napari-clusters-plotter": {
+    "noarch": "46bd8b66d3bc4f3763fa83f68d575a825c6966e5e16b8b88855fed326ea3ca67"
+  },
+  "napari-compressed-labels-io": {
+    "noarch": "d49626d7b1822eb02a62b19b512c20a8e4ca6fa56dc654d5cc8b4ed615eda030"
+  },
+  "napari-conidie": {
+    "noarch": "fc013385cb49d9de3b30143ab605a40854718dbd383f67545b10dbf4c10ed340"
+  },
+  "napari-console": {
+    "noarch": "4c8934ee04c5e6b4a937a91cc6809f0585f017fd85b0f671fe598a4707cba178"
+  },
+  "napari-convpaint": {
+    "noarch": "21ccdc9e41a7ea18bc15216208222e85ce104a5947ca79bb140c7ca98b5ebc7d"
+  },
+  "napari-correct-drift": {
+    "noarch": "aea7c985b2a32d350ad9a18940439515542df16bf0693a7e8ea85662b5db706a"
+  },
+  "napari-crop": {
+    "noarch": "f63e520097addb8f1d4fbe940a967f68056e2814f2fc1a1367e90a88dfd40bfe"
+  },
+  "napari-cryofibsem-monitor": {
+    "noarch": "04cff74bb61f1fe3e96fce452318007148d415ec629326e9ada91f641a1cc63a"
+  },
+  "napari-cupy-image-processing": {
+    "noarch": "de85af7e0bda8af1b3320ea6e5ddd8f359fb3f427ce801cf90406ca8fa535aaa"
+  },
+  "napari-cursor-tracker": {
+    "noarch": "18ddb90e323a01eaff26f74aad6bb0cf43592f986a88cfa0ced2a1c7da23166b"
+  },
+  "napari-curtain": {
+    "noarch": "2e772d56804f6e4a2cb69fbff5f81d9ba7a389c514df308583b9bd0ce011f4a7"
+  },
+  "napari-czann-segment": {
+    "noarch": "b07fe99c2058a6d721014cb1ae82093eae94cf76d7b89c92f8b5decdfe63e604"
+  },
+  "napari-czifile2": {
+    "noarch": "6cfe907b41c6e95878fb6d77ab64b74ef3fde2dcbba53751668307c6024dfed1"
+  },
+  "napari-deeplabcut": {
+    "noarch": "09a201e8db3f2ceab889e81b486d6ea148f3c7db7973aba005aae51d1264222a"
+  },
+  "napari-deepmeta": {
+    "noarch": "f7605e5337cc2c3fe471c10cad79eebcc531b2d4424bff26c3e16caa895af59a"
+  },
+  "napari-deepspot": {
+    "noarch": "67532c6cb498f2ee8f5e332325316bb13ecdb5d84a6e568f40073292fca2db0f"
+  },
+  "napari-dexp": {
+    "noarch": "3007486e926a72aa1d2ef8889929e99addf500cf5eca6b37bf5800ea9023b9af"
+  },
+  "napari-dv": {
+    "noarch": "57e7207165b80ea9e8622a3ed27f214a21cb409259a55e50b4dd9ba777d53e53"
+  },
+  "napari-dvid": {
+    "noarch": "e40f49a6cd91050f4c7b14989666d82684de6590a74386afd2ccc9a207c261cd"
+  },
+  "napari-dzi-zarr": {
+    "noarch": "892a4b10cd3b2ab5d26cdba9a3890c19b20d3aebce16a9f4f1eeada53cc49aae"
+  },
+  "napari-elementary-numpy-operations": {
+    "noarch": "8d4479fcf9c5f6e8ebf0056adb4bf9bb9d22aaf49be39272638bfd44495117b0"
+  },
+  "napari-em-reader": {
+    "noarch": "3db86ec929cc3422024b27ecbf1d80ff9d78f3ae28ba98d3f0d8b67a7289af68"
+  },
+  "napari-emd": {
+    "noarch": "baf78c1d3c54705a7ed22b37b747b6aeba5fa54e030397fd6a2150aedd2cda28"
+  },
+  "napari-error-reporter": {
+    "noarch": "0b8dd6660021faf04d90e57937e75857c3b20e379183a6269d1515f911dd4529"
+  },
+  "napari-feature-classifier": {
+    "noarch": "6d895264aa868c5880d8a4c3abc1b8d789ae695d029e4a48b4361c4276fdb53d"
+  },
+  "napari-features": {
+    "noarch": "3d7620bad039ab848d36bf884ce4475e1e9399660f187a1c87ac29850c2c7857"
+  },
+  "napari-features-selector": {
+    "noarch": "69acc1e4ecaa5bd5d8b69c74796318f3f059642c645bda7742cd3b0394366987"
+  },
+  "napari-filament-annotator": {
+    "noarch": "551fd2927b1a41cb02fcf3eb7d159efad5790ceb16b4ee55766631d8012f9f9b"
+  },
+  "napari-filaments": {
+    "noarch": "117cdad232542d8822f2ef026c05277b6bbe714fda97bb0ac5dea01e3311b2ed"
+  },
+  "napari-file-watcher": {
+    "noarch": "8a541f9a96fb753bffa41cac18938d7814f438b4a99fdc3905f178f7422531f5"
+  },
+  "napari-folder-browser": {
+    "noarch": "8318b8b31996f667c078ae5ed1ad4061b5f48b614cb7b6119e4a91b4d610b91c"
+  },
+  "napari-gemspa": {
+    "noarch": "9dcac62e58d1bee4270b6731d9df63794fb7559025c62ad6e6a63476369331f9"
+  },
+  "napari-generic-simulator": {
+    "noarch": "6a4478b5fda5de60735645f873a1d0915b0c6b071064ca17b46912e0814205b6"
+  },
+  "napari-geojson": {
+    "noarch": "57d69b6a47bb6d4ce1649ca5a175ce662b650876151651b1be76cd8fe4c4bdad"
+  },
+  "napari-griottes": {
+    "noarch": "e7570f916fa3c6c323e160dba1ff15ac8767d9ed31cb9990455ae176e8aea392"
+  },
+  "napari-gruvbox": {
+    "noarch": "5015b1f96d2b3e449373e2e963edf620cf917925608b6d25e61ee484f8e880a7"
+  },
+  "napari-h5": {
+    "noarch": "c2d1c9e1a11a4967161337716aff6f1fe673e9a4deaedcdd210bee5a43612452"
+  },
+  "napari-hdf5-labels-io": {
+    "noarch": "1d892dfd1c24e1190445ddc0e20376d47bb6679863b99f9ed426395447119215"
+  },
+  "napari-help": {
+    "noarch": "79b36ee79971139830b4ee986e246b90a0a66fb70d1aa7c81776cd504695a7c3"
+  },
+  "napari-hierarchical": {
+    "noarch": "f249bff95d822f0ad89d3bec22fc1f1f77e6ed3facf49dd8a1b7a4ac05c03e61"
+  },
+  "napari-hough-circle-detector": {
+    "noarch": "8e439542c89d44504a958396f096eaf0c2328cc220ba7cff1fd9cb9d33f62585"
+  },
+  "napari-image-stacker": {
+    "noarch": "c90c9f96f277a662fab8478e36bbe39853b43d4745b86c028a92c0f73ed6ef18"
+  },
+  "napari-imagej": {
+    "noarch": "f2a73ff870c54e1e564b02ab48338033e4f8b769c82c099533197189bb4705a9"
+  },
+  "napari-imaris-loader": {
+    "noarch": "f9c0ea4748e44055664dc4183d4934cc6019be3828f85489e5da440a4aef28d9"
+  },
+  "napari-imc": {
+    "noarch": "b14cee6aff5699d8ac670422a15c79d8ba14afd331be138c359f7bbc83bada7a"
+  },
+  "napari-imsmicrolink": {
+    "noarch": "ed9a756df740536fcfebcdd86792de0ba2fbe3e7dc1f14bc553eeb8699151820"
+  },
+  "napari-indices": {
+    "noarch": "c808ba629eb7d7de208e71a979b9ddd4a03c244f10981c30367b9914a83c1945"
+  },
+  "napari-ip-workflow": {
+    "noarch": "261287c1085173cc923587abed730fbea660aa1de0520b0fa148506dc635f858"
+  },
+  "napari-ism": {
+    "noarch": "1ba0f7af48d1aeb700ef5a82ce61682aa110abb5a84326426c989e63afada896"
+  },
+  "napari-itk-io": {
+    "noarch": "3244e9fb10c588999255f80e36c88e7df9043bbae7e7f1673bc2e25b360402e4"
+  },
+  "napari-j": {
+    "noarch": "9fc4ec0925fb4c528e69d27b5860d679c6034e51a9cdbd1435e134d7f46e5e61"
+  },
+  "napari-kics": {
+    "noarch": "7fd3a2b6ef1a214dcf00f01e49b98ae2a5f7932e84ba03d9cc6192f178961145"
+  },
+  "napari-label-interpolator": {
+    "noarch": "03cf5e80939ebf92a902cb2121db5bcb98b3bbf4ec7d3eae8601d1ba78335e6d"
+  },
+  "napari-labelimg4classification": {
+    "noarch": "1b4dd3c73d21b191f36eb7aae40363fd106b2a4552c94661b49f0b1c60a2690e"
+  },
+  "napari-labeling": {
+    "noarch": "60018fa375180974d65385bd3c883745a88c6f5a783bb2ca03e6a3d886f922ae"
+  },
+  "napari-labelling-assistant": {
+    "noarch": "9390ded135671392e28d7e1b175e323bd054f70db0587625eaf7c85b04c860eb"
+  },
+  "napari-labelprop": {
+    "noarch": "3d29409bb7e6907d26c7ef94b19b1c0766f52629fd512129961e3149ad2a0f89"
+  },
+  "napari-labels-overlap": {
+    "noarch": "285e193bd8d0280de06dd2c0b3f1dbd141c6aafbec548c8755bf8a784b449073"
+  },
+  "napari-large-image-importer": {
+    "noarch": "aed7e9e9280f9ad71ca4c06f80361c195571c136af8f28d7d8fd009021456b7f"
+  },
+  "napari-layer-details-display": {
+    "noarch": "5f145115f1f0062e2ff2b666b75b5482e80588c72668ffe280d5a3db935a17cf"
+  },
+  "napari-layer-table": {
+    "noarch": "318d0db244b0e1b07d651c2bff9cc661d30d1494c62b9b55d2f2d5e50b815a4d"
+  },
+  "napari-lazy-openslide": {
+    "noarch": "72c11d1e6caaad504f703d78db079d78406aacb40cc54ba46e10eee04d28b7bd"
+  },
+  "napari-lf": {
+    "noarch": "a4c4c643e8aa4400140a7709b1d32fc74b5b714a800fbb0b18564f04780e8501"
+  },
+  "napari-live-recording": {
+    "noarch": "6d9a0d7e490dcac2a36a8bd7e9b28a5b00cd8d18dce5802a269ea177a83c5dbe"
+  },
+  "napari-locan": {
+    "noarch": "7a89c1a9c6edaf95d6ac967d60e9c415daf445f3b8a79ae636c84c35a9994d2e"
+  },
+  "napari-locpix": {
+    "noarch": "a02c029fe4b87edd47c252ea3b93285db73800b07951dc1344e5af4cfd947225"
+  },
+  "napari-macrokit": {
+    "noarch": "cf39348cf019024bad83260353e481c9cef1232cf71bafc5bc634fa4f4b88054"
+  },
+  "napari-manual-transforms": {
+    "noarch": "da3456589f1955cef358699f854c28d2b6e048cc59657408fc1345a686c8186a"
+  },
+  "napari-mat-file-reader": {
+    "noarch": "df08ed4d5d670b0d1eecd4eb4e5f04aee113006d573f77f027735f9054e29a18"
+  },
+  "napari-mat-images": {
+    "noarch": "6e1210bb151642b448575f2877b1eab5dd6a2b24e52459d348a06315a76c5b21"
+  },
+  "napari-math": {
+    "noarch": "a990cf006a25d435da61ce288dfa2659760bef759e50d28074ddfc94f1b94e7d"
+  },
+  "napari-matplotlib": {
+    "noarch": "e5784ea9efa1e522b14922332d51029db337649257f149d4a008fa8338e83028"
+  },
+  "napari-mclabel": {
+    "noarch": "d4459fac83836e6773afed6a31ea07f4aab2d388fb00f07332bbb13728c8381e"
+  },
+  "napari-medical-image-formats": {
+    "noarch": "9e0682b4467c6debe9cda499abee06df2d1d9c482c97cf5d58b8c8b296f95df8"
+  },
+  "napari-melt-pool-tracker": {
+    "noarch": "3882d51686b9b1633f788fe3e424d026c7639f11f392af40f931c5c9642fe099"
+  },
+  "napari-merge-stardist-masks": {
+    "noarch": "aaedc3dcb8929964ea82ec67ed59ac7c75a1e92471035adc8d11c74506a666c1"
+  },
+  "napari-meshio": {
+    "noarch": "e0a79f739d9efd8bc90cb1834daa44b5cdf3529e56410ae3b9c77f76abdf69de"
+  },
+  "napari-metadata": {
+    "noarch": "a2071c16381f359bd7fd8ad9c550dd86c1d2be409313713dd32423bec9baa317"
+  },
+  "napari-metroid": {
+    "noarch": "1a1ce85b87f405f87464114d7bca560ef1aa741b42b9178dbffa7eb07be7b0e4"
+  },
+  "napari-micromanager": {
+    "noarch": "1aaceb0088a232fa3c3cf0a3f3b51271aa7ace24411d18dc1352609696a9c64d"
+  },
+  "napari-microscope": {
+    "noarch": "93c95ff94df9b7262c8c7544db5b4e814093f82784b9932c95a70fde85c6e898"
+  },
+  "napari-microtubule-analyzer": {
+    "noarch": "46864bea216afc9133865e22caa06374f2583e5e510a27791331257db9039a23"
+  },
+  "napari-molecule-reader": {
+    "noarch": "d084b7f482027988e97bdd594f61832f4c0c571a027ec6ce8bc70eb310c4b938"
+  },
+  "napari-morphodynamics": {
+    "noarch": "bfb99e1ca135c298779bacf03f4828027b596ae7d1106068032a31fc582f4b3c"
+  },
+  "napari-mouse-controls": {
+    "noarch": "f79ef86334538783f979f03040d7205229d1b1c76b37a12590e66d63c6310de5"
+  },
+  "napari-mrcfile-handler": {
+    "noarch": "5b2870173716c846af129475f5576e5e46ae4294048fa53033df8552da5b8707"
+  },
+  "napari-mrcfile-reader": {
+    "noarch": "cccf390cc77f9a29b4480c46f668d2f8998307b03bd41825ccf4e01126ca4cf3"
+  },
+  "napari-multitask": {
+    "noarch": "232a54c54c6cbba5799bca993ae2331bffc088692ee65aec7e137481b53a8e0e"
+  },
+  "napari-mzarr": {
+    "noarch": "8266d2b7a9397c0d180470978a1bf7523636dc3931b6021bff661567cc0a5e6e"
+  },
+  "napari-n2v": {
+    "noarch": "88b1602e801456d828d301ff6ed5a193624269af5092329b3534dd85c533be4b"
+  },
+  "napari-napari": {
+    "noarch": "16114224cd39c5e08b38233d5418297577afcb17c7b83abc05b9132cf85cb908"
+  },
+  "napari-nasa-samples": {
+    "noarch": "14f76964603f56c4fd8ecb422d552f319c3d9e01c957ca8c028bea4064a475e8"
+  },
+  "napari-nd-annotator": {
+    "noarch": "608a26db49c1297ffc9e036dca2552ab8e4c51801c8372b3b2a86cf0248a6e45",
+    "linux-64": "1fdf53799729941641306baf7868d3d8b3dab618784c45e01e658d8cd7531d90",
+    "osx-64": "a509a27fea6ea8865b52faf8540e485513d0a37832b2cf8721f68d4d47dbf9f5",
+    "osx-arm64": "408e06654bcb5c80e2eb05c1272ca9f160050f4c65aae76541f40ca27397f4a5",
+    "win-64": "e195f4e9cea5d15121a1d87f164b478523014549051945d483365d8557f87b45"
+  },
+  "napari-nd-cropper": {
+    "noarch": "52bd477460a547d45d47be31ad560ca4213b01ea9de4ab24f7fda6cacc1f6aed"
+  },
+  "napari-nd2-folder-viewer": {
+    "noarch": "07353a72f0a8ebbe08beb6d4966289b76612ce378fda979aee2d824590d306c1"
+  },
+  "napari-ndev": {
+    "noarch": "666a8a69de47194afef32b9e87895fbc1a377a7794d94a38888329208fd69779"
+  },
+  "napari-ndtiffs": {
+    "noarch": "50637b10f04ca1c7cac17a5960660f046053e4f550e1144a6d397c98de7c5739"
+  },
+  "napari-nibabel": {
+    "noarch": "0b7df8c549eebd012f6d045bdafe1bacc1c4bb74059a77705225ab82041552df"
+  },
+  "napari-nifti": {
+    "noarch": "b896daf4a1b8167262f6c12487e6c558b8a71d910ea9d43602629e70ab42a99b"
+  },
+  "napari-nikon-nd2": {
+    "noarch": "7cc0bfe61e1aeaed9c1f8cd4ab4b8635956fbc49322e71957cd824473958160c"
+  },
+  "napari-nlm": {
+    "noarch": "5e12f2c1234c926b16331e0c54d891146034fe2031a4fab9c64da73c284d41d7"
+  },
+  "napari-nyxus": {
+    "noarch": "13a1325e13686f67920070d5fe9e0a4e7f9f7f2252eb088fa99c1833b56c02eb"
+  },
+  "napari-obj": {
+    "noarch": "c8f06f1fb38113f6a1f94eafcdfbc9d48308c56abfac6aa2b5ab01131c1c7864"
+  },
+  "napari-omaas": {
+    "noarch": "f250bbbbb432a09ac6df7942cc72b6619386cfa82543e86a48647aa922e6b837"
+  },
+  "napari-ome-zarr": {
+    "noarch": "d4e403ab475d97bdde1cbe78e20a4242b8749fcb506355b2ea78c77ccc651180"
+  },
+  "napari-omero": {
+    "noarch": "8652d8ba5961373a91207bb848c4ebeb1dc276a1d55d60bee45e13a0fcda85cc"
+  },
+  "napari-organoid-counter": {
+    "noarch": "0a60fae1cb27e48115f2a24e917ca141122a05445171a0713e6e5e1ae85b80b8"
+  },
+  "napari-owncloud": {
+    "noarch": "1eb9ae312e03795f348f42b6e8295b5e1a0e56640357aa1edf1d59d5911d0253"
+  },
+  "napari-parallel": {
+    "noarch": "1972c22f220d06608230e9d910b5d2b304a94b128dca98232da7af1efbe63a97"
+  },
+  "napari-patchcreator": {
+    "noarch": "17a976769a4dcfed51f2797d79ad138f384fa3430431f6c8748f44a8eb51d561"
+  },
+  "napari-pdf-reader": {
+    "noarch": "fbc35eb82a28cc48697f564c3c9d22816c0cbc811b5264ae5e1ad97f5ba83af2"
+  },
+  "napari-pdr-reader": {
+    "noarch": "d9bb5c674f21cfd03e9dbf98055451a8c2fa0018e0a4ad10ddcea2ee5ecd9fd6"
+  },
+  "napari-phasors": {
+    "noarch": "0e13e5ee6b35440954a26d5733f8f7cc3df4c844649639ef48c3e3045c296c17"
+  },
+  "napari-philow": {
+    "noarch": "89e46c8de63ee392c36aca470e357d7b29b716ebefcd7a04756d571997891513"
+  },
+  "napari-picasso": {
+    "noarch": "96847a766dd61a64d04a26387cbef10ffb37c8eca5a68638a7308ac08231c5d9"
+  },
+  "napari-plot": {
+    "noarch": "2a4c852137562e46a9e73eb72bfd509dc957f1b59d7499f7f4d93d6573224b54"
+  },
+  "napari-plot-profile": {
+    "noarch": "dd5c6a89f4696c930f3d159b1d394910ecf9ec130b1bba2a8ece35154289fb03"
+  },
+  "napari-plugin-search": {
+    "noarch": "7ae59b5cecb894861b45f9bba9ffbaf278b8d39957f46cd4ada3f1976fef4f93"
+  },
+  "napari-pointslayer-projection": {
+    "noarch": "d57fdf41a78f2241b3434b40214cb2edbde94f5d03d6010f17fec7507b656bb3"
+  },
+  "napari-power-spectrum": {
+    "noarch": "01eb4f7e66d704ff0b4740516493ac9b60323ac6eef302a4bc33302fbef91d5f"
+  },
+  "napari-power-widgets": {
+    "noarch": "0595ef1cf92b0c11c4fa8e8d1f5804c96e15be1b72e9574b904742177cda040b"
+  },
+  "napari-pram": {
+    "noarch": "cab24853907e3048521ff03ee29dece6ef8e7edea890699565297fb1239d8c0b"
+  },
+  "napari-process-points-and-surfaces": {
+    "noarch": "15b7edc42fcd82b8329735ccd43cf83c6463ef503e1d3432f4f880bdb8db20ba"
+  },
+  "napari-proofread-brainbow": {
+    "noarch": "e55a7969273a41d3c81b0f015e6b1eb2b8d37c6ba309c131cfc95dbf29168b12"
+  },
+  "napari-properties-plotter": {
+    "noarch": "84c1b8503c878adc05dfc131a7b82db3c6063c548f0ae02643e18ad2e238fdbd"
+  },
+  "napari-properties-viewer": {
+    "noarch": "97bd542dc869da2e6e55175375937df54a5c1af914db15796c9ff4246623ad52"
+  },
+  "napari-psf-analysis": {
+    "noarch": "7ed4b77b69e813267c96de7983c6aae4607f0cfc8e654ad81b823803fbee800b"
+  },
+  "napari-psf-simulator": {
+    "noarch": "c12aa280021424df809929aa61a0f234ec9e141e367f96ee1d1960a96498f211"
+  },
+  "napari-pssr": {
+    "noarch": "8d85af1f2a1b3b4f08cab53ab169ed1eac273a02d9b0c90158093ec260c751a2"
+  },
+  "napari-pyclesperanto-assistant": {
+    "noarch": "b100756c5b3c4b4ed2e5c9b0843ef36e35d7f3ed40919896fe2c23714c9a0a97"
+  },
+  "napari-pymeshlab": {
+    "noarch": "41bafa787bbba138bf9d042422ce4cb0256a3517e9d63bb367a496e4ee59bf58"
+  },
+  "napari-pystackreg": {
+    "noarch": "70a4b9fe8fefb55a14deb1241edfa0f8a0b9d32c054a3b62faa7d58e8590304d"
+  },
+  "napari-qrcode": {
+    "noarch": "9d0f66f2268b47b82b1c38287a828672584ce08eb0e0bf36959c3cc793b30481"
+  },
+  "napari-rembg": {
+    "noarch": "c67baec2f55208237104f397c1ffba58573f7ab556a815b20b2c196597addb6c"
+  },
+  "napari-result-stack": {
+    "noarch": "b4bcf161eeeed321b5a27ec62b400d9f79b2bc3ebb28d4472d86866844d9bdd8"
+  },
+  "napari-rioxarray": {
+    "noarch": "225a6f98a402b8d4518a925e01df535249f7995e18be37458025ec221487fb90"
+  },
+  "napari-roi": {
+    "noarch": "4c9dbd3596942020a9c5baa871010ca8c99dc937a35df06bfac1a8d9704e9683"
+  },
+  "napari-roi-registration": {
+    "noarch": "aa114514b2ad99b1966ed6a5beb45f1906b48484ab71f6c34d900ef68b2f66ce"
+  },
+  "napari-sam": {
+    "noarch": "8425300f012b01b024dc649cb1496dc124cdcbd0c8d04bc051c03beaf1cb9c8b"
+  },
+  "napari-sam4is": {
+    "noarch": "9337916415f02895126058e7a434ae57d0aa2c3c9d98e725b744048da5f14b5e"
+  },
+  "napari-sc3d-viewer": {
+    "noarch": "87aee0b77510b6dfb57720b40ff2b2b49c662c0219452d445a3d1aa24627f2a8"
+  },
+  "napari-script-editor": {
+    "noarch": "5fbe9b4192f3b0c47e4433974a3f2dad54dd2d31ef847da82722a1cb5e2b0315"
+  },
+  "napari-sdeconv": {
+    "noarch": "cc9a3692fb94c090334249116100c250421c85134af10c9c5c617299e7e104f0"
+  },
+  "napari-seedseg": {
+    "noarch": "6b38f75c8cf9270f56d09830493e9e1a9514732c85ad3471ddcac10c9323610b"
+  },
+  "napari-segment": {
+    "noarch": "e8caeec1b589ebc601cf2220a0aeb1b50a76aed55f87e78e43b8d9f380efeb3a"
+  },
+  "napari-segment-anything": {
+    "noarch": "f3a939e8d69196fc164ca3de1874dbf4334410cf35abf3f369d25a724382d3ae"
+  },
+  "napari-segment-blobs-and-things-with-membranes": {
+    "noarch": "56153bb41934b71b521fd5db918cd7aa876e2b85841e895efe7b08ac49e0c0ff"
+  },
+  "napari-serialcellpose": {
+    "noarch": "b0a0fd08e8182a15fa59fcb68d98e6991ec237dad0f10a071dad5dc4a21948ef"
+  },
+  "napari-sif-reader": {
+    "noarch": "1eb5fc50b91e3c3a6c24fecb75e8d8d774c9bc665d79095a9bc4b553fbe412c1"
+  },
+  "napari-sift-registration": {
+    "noarch": "c0e07c109290f946916773b08bd96b33e662d400136b1bd392c368e7622723b2"
+  },
+  "napari-signal-selector": {
+    "noarch": "87a21ff4d1ec34e8ca3dc99c5cba77c5ff2404c42e387751b8840de050a8bab2"
+  },
+  "napari-sim-processor": {
+    "noarch": "a8fdde686d8b84e6b590877e7ef4f7a5193ed2c6368acad09dc928266a05d8cc"
+  },
+  "napari-simpleannotate": {
+    "noarch": "329461310437d24d42403eaad2f55d92e48baf459b70116249352859c08db84f"
+  },
+  "napari-simpleitk-image-processing": {
+    "noarch": "2c187093d9304613bac3ca3f4f9e6c99368e90fc1a1f7c297a98499317462c4e"
+  },
+  "napari-skimage": {
+    "noarch": "07dbdf314a441bd9e32d6387e0cbad7cd1e0c37ef4d15d8197b07a497a982f40"
+  },
+  "napari-skimage-regionprops": {
+    "noarch": "4ede86e6c83fa91d6e3b395ec601d2d147f2f2b859eef14a7548215919f129ed"
+  },
+  "napari-solarized": {
+    "noarch": "f8b8a191c18bff969c577162cad8eba6b69af6428d4845c354a68b1c662fc88b"
+  },
+  "napari-spacetx-explorer": {
+    "noarch": "b21d4efea6578d5ec0b68296c973d924c2ad3376eb828693946317ecf894244a"
+  },
+  "napari-spatial-omics": {
+    "noarch": "d15ad528dc48d55726164030a065b9aef5fad3c3012dc489ee60532c06677ac1"
+  },
+  "napari-spatialdata": {
+    "noarch": "b1a33cfccbbd7973bc9db37cf1cc6b4a035de32f10facc4d6fbbff512b341997"
+  },
+  "napari-splinedist": {
+    "noarch": "cc612ad0e039c5b95084fe5cd9370f6c30e706038a99777ca5e012bd72283919"
+  },
+  "napari-splineit": {
+    "noarch": "e1e628bd0c9cec46d1e776539103b797b1062ab6fafdbc5198c4a8c873541dd6"
+  },
+  "napari-spreadsheet": {
+    "noarch": "32ba06709dcac9b1889482cb99c1e26da508103c0ecb43f903bcd8933581372f"
+  },
+  "napari-stable-diffusion": {
+    "noarch": "4fed2e04fc312cae1484c6695536a08d17c1239806cd0b2f44d18f7c42840838"
+  },
+  "napari-steinpose": {
+    "noarch": "6ca88a5eb8182194f37f45580f81e31dad9444725d371c1bfd2f344ee6538932"
+  },
+  "napari-stl-exporter": {
+    "noarch": "4dec899454e84708d4d85329747628e4f903cdc42d51f6bbfedd0fe436f1218c"
+  },
+  "napari-stracking": {
+    "noarch": "def1f2b7f8dc17d85eec128988dd226b53916aef94fc6197a81c1da525fcdab8"
+  },
+  "napari-stress": {
+    "noarch": "7fed55f83123f310a5c15922473e0158bc7b2ad23f976c7a90763ff8656ad47d"
+  },
+  "napari-subboxer": {
+    "noarch": "5e4050ddaa6e8c085e7fad3b834b95d10ccf6955ba762ddaa7a2163cd3717cdc"
+  },
+  "napari-superres": {
+    "noarch": "8f2f316d9688c2718d519127edd613e73c6ec5a51c199050119f51434b418000"
+  },
+  "napari-svg": {
+    "noarch": "a644619e4314d6d827e146d3302ca9ca16afdfede33d433df4875885d55df83f"
+  },
+  "napari-tabu": {
+    "noarch": "2218bebdd89b9b5c2f915f1f4ed57e2c669f6cd39cf3961dfedc221033628456"
+  },
+  "napari-text-layer": {
+    "noarch": "72db15ba512abbbd79d78010f053307f53c82b9b114b7a46adf0db0e80f5e6c6"
+  },
+  "napari-tiff": {
+    "noarch": "b3d04afdd4cbd679ad7f78c7911ee80d14752951fde6cd5e7e616027ae38e946"
+  },
+  "napari-tiledb-bioimg": {
+    "noarch": "c0475795f24f48d5824501635bad7949c96b4538e146029305080c0b22882035"
+  },
+  "napari-tiler": {
+    "linux-64": "9262e9ca317fe082727576a5cb2d0f3bee59e5717f4920e8397ae6bb1393742b",
+    "osx-64": "d068d752a24f9393f44487c9fdc026115743dda98a4bcf1b278cfaa06d084222",
+    "win-64": "d553193d445ae751f52a0910aeb42997d2952a8f05d5fc5d8918a5f15f80acb9"
+  },
+  "napari-time-series-plotter": {
+    "noarch": "339a574dbdd22fdfa96c4aa9ef41333e8d46c698cc7b3dbcf91913fd2fad8533"
+  },
+  "napari-time-slicer": {
+    "noarch": "bd9e63a44c9c707a4b63e1cd56115488765e2412a1cea70a73db05e2e6cce225"
+  },
+  "napari-timeseries-opener-plugin": {
+    "noarch": "695dc1a5c1b43519e5a5a76357553f5140adcfbbf2b189f9e3fe55f2a5a2af9a"
+  },
+  "napari-timestamper": {
+    "noarch": "4d9186b20e0d9baefb88374bb83d2cfd7d2fe891910177c52e1d7a2d54968a34"
+  },
+  "napari-tissuumaps": {
+    "noarch": "ba49eb3e33a0fd89ea5ab406f8ac7c6921ea7254c3af8ea1448b79360475b02e"
+  },
+  "napari-tomocube-data-viewer": {
+    "noarch": "39257977e34a55be808e728ad76ff43317f99725dfb3144942f22b834eab4049"
+  },
+  "napari-tomotwin": {
+    "noarch": "29955feb54cb76ca828d8bc984c53466511a815d5d5a5663eab46b9b5462e1b1"
+  },
+  "napari-trackpy": {
+    "noarch": "9582648db0f98fb38ca1f057b06d50a2d84c1b2d421301d85abdf71ef5300f05"
+  },
+  "napari-tracks-reader": {
+    "noarch": "7f6b43de4f1dce9785a03c43ce0bc3bd944a4db36578be98584926a2c5c5bd1c"
+  },
+  "napari-trait2d": {
+    "noarch": "d1a514c42659fad408f97c0302a162f57a535c17c997ba97e2c5c920a57e283d"
+  },
+  "napari-turing": {
+    "noarch": "4f1e38e33b4116645c1ea74fd623bf9346f5d07f19a853108177e53850621a1e"
+  },
+  "napari-tyssue": {
+    "noarch": "b29d8e7eba9544568560e1ba4dec4aff082aa793bf98f3e7005779542e31be61"
+  },
+  "napari-ufish": {
+    "noarch": "d18899705ec4078b61b9683f46e39166b1ca1b536e9a44a9aafc84a9d7e5ffa6"
+  },
+  "napari-ui-tracer": {
+    "noarch": "ff957ae558c0ba000acc7bcfb6f2ad7c7e184bd77d8cd24787ef86ce8fdadb4e"
+  },
+  "napari-unicell": {
+    "noarch": "fdec13911e2db070f66632b870f5a19f1f469870c50439a1882c85fa0243c544"
+  },
+  "napari-update-checker": {
+    "noarch": "a8d124a0d784a01d913ef2db69da790622115e6835f2945bcf2b3eaabc29a0d2"
+  },
+  "napari-validate-random-label-predictions": {
+    "noarch": "720fb8a56dd9d7611d48e18a63eee8a554c533dfb1bcc1c5ee9f3c1097cb61d5"
+  },
+  "napari-vedo-bridge": {
+    "noarch": "42606fdeed4f4effaa251690c884ed801cbd42df9a5a7b023ebdbab313059717"
+  },
+  "napari-vesicles-segmentation": {
+    "noarch": "4bf53a45ad96fa056ad7b13d554019595a85faf59e4566d4c4c4b29b4abb64f2"
+  },
+  "napari-vodex": {
+    "noarch": "7eb8cb08054de4832472a3ff46c2a09fb2c491f217869a7ac0c555544190eeac"
+  },
+  "napari-workflow-inspector": {
+    "noarch": "2e2f9de68f61fa3524896c2bd6f8d2de8b85d656944f3eaffb5ba62065c6dad9"
+  },
+  "napari-workflow-optimizer": {
+    "noarch": "ccf4845f961aaa5ac4c486adf2855d72066f9bd5c8f5a9eff6e27cddb9c6cccc"
+  },
+  "napari-workshop-browser": {
+    "noarch": "6bd60a3a08ebba7fbcee027ba2f96abb2a0fd1afdc599e9e9a5115d87da95d25"
+  },
+  "napari-wsi": {
+    "noarch": "f76f0bfea5b49ab5c0d00e505b09f2e483861c9767e25de4f4da943547be39ac"
+  },
+  "napari-yapic-prediction": {
+    "noarch": "221929bae67188775ae04ec39c65622ccb1cc7a023bd281fbe815ecebb775d8c"
+  },
+  "napari-yolov5": {
+    "noarch": "142d90df1ecbdb188bf9fa7cebc56bf9d06df9da864de6fd9f6a6b0b1431219f"
+  },
+  "napari-zelda": {
+    "noarch": "9d970edc217f77da0804c1691d97fb582133700d00cfeb9526a62c5f1c4839b6"
+  },
+  "napari-zulip": {
+    "noarch": "2c67c35eb4d32f0a13b45a8f29297a1fb6cb60db11f64ad292f7fe20c43059db"
+  },
+  "napari_video": {
+    "noarch": "4307955c9addb0d02243834ab47807c505f772350f186af7ca41ec4a4a8ae085"
+  },
+  "natari": {
+    "noarch": "2eae0f93f5022e3d5aa2e76f2e98c5927fcd6b22c15871298cd76de053cbe390"
+  },
+  "nfinder": {
+    "noarch": "31fc2f861e43f87deb9f3f99a61c4d8fedbca2489a06f3b0e73adab2641c14af"
+  },
+  "offset-subtraction": {
+    "noarch": "61fb48f606cfa50196eae0de74dfc5323013958c2ab4549a079fc02a9cef2591"
+  },
+  "okapi-em": {
+    "noarch": "d76b8d8134fd7f8fce9ff44e70032332ffbf95e8b9a1bd32f0671a64a7172df1"
+  },
+  "ome-zarrpari": {
+    "noarch": "c3e2c9788ed4957cde0e1a8d41d9202c55408e5b1c01d3fc217ca7b95e69143d",
+    "linux-64": "75a9b4ac8f30727bda16dfe7a3212be14b6a3f6981c09040c1f2dab86bf563fa",
+    "osx-64": "a25fa94c9c4b96b671a744a7d482c4d85e0a73ea14c356f01a7b3cb6f83c5e9e",
+    "win-64": "e23600f35355953f0a3e3940ce5dbb1a2307582650cc230b5431f388071e0f63"
+  },
+  "palmari": {
+    "noarch": "0c0cf6a5c8273880b15e98d9a897a2f576f4d48d7ca5fdc5b633522daa37e823"
+  },
+  "partial-aligner": {
+    "noarch": "0e891eaa915b281753e06ea030c304f02e462ef3fa0936781125a51c9e02ab45"
+  },
+  "partseg": {
+    "noarch": "2cac610dd8355599419c9340021b57d1101b016d13017c849a93516ba4a04a70",
+    "linux-64": "cb825eaa0185dc3daed60dbdf55f60fa70b5ea6ce74bf744e35913940f0119c8",
+    "osx-64": "02cdb6348238d15c2ee6909cbeaae9ba2a84578aa417dbb3b6b0d18bbcc2b924",
+    "win-64": "ae5d5bd32da6c2cf8dde88e5484787fc71d5ca96ddc9c7147a56d36db919cd04"
+  },
+  "partseg-smfish": {
+    "noarch": "d26d9112e88345e5192758b15a28807b098f3ab527b6725082e0244ef2ce5ba4"
+  },
+  "platelet-unet-watershed": {
+    "noarch": "e8d46b11586ee53c65aadd2b24428ed84f6cf2baaadb0cc4d9f8ed2f6dc8e2a2"
+  },
+  "platymatch": {
+    "noarch": "89283ebd68884183f34bd69029f48ef67c313da9ade871d67eef3f04d0345878"
+  },
+  "psfmodels": {
+    "linux-64": "8e5598151af7a6946daf244637a3e90fc123204ee9ccd22e5f9fc2a105d9d556",
+    "osx-64": "1d2297ebf818d57dfa979984f3e03c130d13618fbecc443d8e50344b28926a50",
+    "win-64": "c12239a5589d2b381428afbb8751e679a2df3c2e9817310f8b4f67cd4c77343c"
+  },
+  "pycudadecon": {
+    "noarch": "50f0f2b5689f7bacb1abe975ef1492165ec886cb1962972781c0d693166c05b4"
+  },
+  "recorder-napari": {
+    "noarch": "b90e4d7f632400ad8c15110214683bd1248eccd0fdccf1a76cd68efea7f9a7e2"
+  },
+  "redlionfish": {
+    "linux-64": "80caeab112389b7e0a63cf353732abc21d086716ec6c5ac5e7d785aa0e54cfe6",
+    "osx-64": "fd192475f572bf3f3dbc131085221c07e9d79ea2a75d4a4f4078c1b872db7163",
+    "osx-arm64": "b4997dc881d42184816adf9e11aa5f4f61d78ad63833861b25e5962591ab112a",
+    "win-64": "848137fb8300edcbb7a459c36fa6fa3c991d977a1072897e84c08e3d6f8e5b51"
+  },
+  "set-calibration": {
+    "noarch": "4ae558f632a08a883e8013acfd6cc6761f6603d72707ba60c8efd1acf1b28407"
+  },
+  "skan": {
+    "noarch": "95662a4871a68c91a2cca53b50539576c73e96277b3596e31f3832f43dde4488",
+    "linux-64": "9ec50387dfd7f0237b3bfd5547c27c73719fd103dd942de6911bf9c01e7a4ec2",
+    "osx-64": "ec6609d955d5ed4e20a0b1b0bc6988039dfef67b3b52bd3508577d547afa73eb",
+    "win-64": "eda6f4c50d08c728ce458075ff072371a8d43c7450a7f9cde9a2014e1a9f2448"
+  },
+  "smo": {
+    "noarch": "55a05611a54a067c7630d4bd54122e9e870e7bbab3fb8558f888203c768a7d4f"
+  },
+  "snouty-viewer": {
+    "noarch": "65d3de185ff5ac7d0432840f9e64410f657c2551b1ee7abddf2625d2a134c407"
+  },
+  "spots-in-yeasts": {
+    "noarch": "9e3feac1356ece217818eaf322a67e7d6c13583476f6946e1f7d720acbe7bccd"
+  },
+  "stardist-napari": {
+    "noarch": "33bc1be508daa03f5db807f7c9ca81143b2a0cf213b5dfc4d23e86b2a24b4d36"
+  },
+  "the-segmentation-game": {
+    "noarch": "689c4428d1d3db9d1c536177934ff1eb4ddc5632eb2403f482fd41067ea732ec"
+  },
+  "tootapari": {
+    "noarch": "6c3b5b07d982aabaf3c46903c18b355d329cdf398c850bd1ba32dc0aaa34371b"
+  },
+  "vessel-express-napari": {
+    "noarch": "8f9bff26dbdde34b6b2fdb246d831ecd4cbbf05e0ec14b8a5e6710ff17e84508"
+  },
+  "vollseg-napari": {
+    "noarch": "86415f6c26c9c078b6c8622d81cf55115be3e168da2678db3773c0df0d798b1f"
+  },
+  "vollseg-napari-mtrack": {
+    "noarch": "90acbb5ff0075f7c324502f51d87a1347dee6673f2a37d405e225d0c3ff64202"
+  },
+  "waver": {
+    "noarch": "2fc28f0e7eaf201bbcfdf0f13ffbf9ed098a5b1048f513afcc08363c84838fed"
+  },
+  "workshop-demo": {
+    "noarch": "fbc228bcc603bfe65c8efd57036b6155c219d56c408c6392b548cc0deade4107"
+  },
+  "world2data": {
+    "noarch": "cd84048a6eff2f517ec1f364c01c95db758dbcf5ab6d5962b36ea0bbbd79a521"
+  },
+  "yt-napari": {
+    "noarch": "55b149ed438f69b350b1c345f931b99af74badf2a835fe06b171e83099410a94"
+  },
+  "zarpaint": {
+    "noarch": "029a79dd2cac967b3f880ff25bf5a092ccc1abbf9cdfb37e4dea719185be111b"
+  }
+}
