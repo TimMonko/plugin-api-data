@@ -13587,7 +13587,7 @@
   {
     "normalized_name": "napari-qrcode-barcode-scanner",
     "name": "napari-qrcode-barcode-scanner",
-    "version": "0.1.6",
+    "version": "0.1.7",
     "display_name": "QR Code & Barcode Scanner",
     "summary": "Scan QR codes and barcodes in napari: outline each code of an image layer and read its exact text, on your own machine.",
     "author": "Thibaut M\u00e9len, Nicolas Cella",
@@ -13595,11 +13595,13 @@
     "home_page": null,
     "project_url": [
       "Homepage, https://qrcode-ai.com/en-US/qr-code-scanner/integrations/napari",
-      "Documentation, https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations/napari",
+      "Documentation, https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner",
+      "Changelog, https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/integrations/napari/CHANGELOG.md",
       "Source Code, https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
       "Bug Tracker, https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/issues"
     ],
     "pypi_versions": [
+      "0.1.7",
       "0.1.6",
       "0.1.5",
       "0.1.4",

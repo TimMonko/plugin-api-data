@@ -486,7 +486,7 @@
   "napari-pystackreg": "0.2.0",
   "napari-pyvertexmodel": "0.0.1a0",
   "napari-qrcode": "0.0.1",
-  "napari-qrcode-barcode-scanner": "0.1.6",
+  "napari-qrcode-barcode-scanner": "0.1.7",
   "napari-quantem": "0.1.0",
   "napari-quoll": "0.0.1",
   "napari-racc": "0.5.0",
