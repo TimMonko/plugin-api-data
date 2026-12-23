@@ -1781,6 +1781,7 @@
     "muvis-align": {
       "name": "muvis-align",
       "pypi_versions": [
+        "0.9.0",
         "0.8.1",
         "0.8.0",
         "0.7.3",

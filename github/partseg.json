@@ -10,18 +10,18 @@
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2026-12-22T13:05:43Z",
-      "message": "test: [Automatic] Constraints upgrades: `imageio`, `napari`, `platformdirs`, `simpleitk`, `xlsxwriter` (#1526)",
-      "author_name": "github-actions[bot]",
-      "author_login": "github-actions[bot]"
+      "date": "2026-12-23T17:10:42Z",
+      "message": "chore: Enable ruff D400 docstring rule (#1535)",
+      "author_name": "czaki-bot",
+      "author_login": "czaki-bot"
     }
   },
   "coverage": {
-    "hits": 30764,
-    "lines": 32973,
-    "ratio": 93.3,
-    "commit": "a65021dd24cbafd3ab6eb959501f4e86338e9750",
-    "date": "2026-12-22T13:05:43Z",
+    "hits": 30765,
+    "lines": 32979,
+    "ratio": 93.28,
+    "commit": "c45a16ffa5e3b6762315d8ecd7145d8ae0a71f20",
+    "date": "2026-12-23T17:10:42Z",
     "branch": "develop"
   }
 }
