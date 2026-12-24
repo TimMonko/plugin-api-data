@@ -10,8 +10,8 @@
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2026-12-23T19:04:17Z",
-      "message": "docs(assets): show photographed scenes under every earlier picture name (#559)",
+      "date": "2026-12-24T17:45:44Z",
+      "message": "feat(engine): search the grids of qr codes in our own code (#572)",
       "author_name": "Thibaut M\u00c9LEN",
       "author_login": "ThibautMelen"
     }
