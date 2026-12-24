@@ -15631,7 +15631,7 @@
   {
     "normalized_name": "napari-sprout",
     "name": "napari-sprout",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "display_name": "SPROUT",
     "summary": "napari plugin for SPROUT: seeds, growing, editing and AI prompts for 2D and 3D segmentation",
     "author": "Yichen He",
@@ -15644,6 +15644,7 @@
       "Changelog, https://github.com/EchanHe/SPROUT/blob/main/CHANGELOG.md"
     ],
     "pypi_versions": [
+      "1.2.0",
       "1.1.0"
     ],
     "conda_versions": []
