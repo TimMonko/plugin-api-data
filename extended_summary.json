@@ -2748,7 +2748,7 @@
   {
     "normalized_name": "micro-sam",
     "name": "micro-sam",
-    "version": "2.0.2",
+    "version": "2.1.0",
     "display_name": "Segment Anything for Microscopy",
     "summary": "Segment Anything For Microscopy",
     "author": "Anwai Archit, Paul Hilt, Genevieve Buckley, Constantin Pape",
@@ -2761,9 +2761,11 @@
       "User Support, https://github.com/computational-cell-analytics/micro-sam/issues"
     ],
     "pypi_versions": [
+      "2.1.0",
       "2.0.2",
       "2.0.1",
       "2.0.0",
+      "1.9.2",
       "1.9.1",
       "1.9.0",
       "1.8.14",
@@ -2783,9 +2785,11 @@
       "1.8.0"
     ],
     "conda_versions": [
+      "2.1.0",
       "2.0.2",
       "2.0.1",
       "2.0.0",
+      "1.9.2",
       "1.9.1",
       "1.9.0",
       "1.8.14",
@@ -13594,7 +13598,7 @@
   {
     "normalized_name": "napari-qrcode-barcode-scanner",
     "name": "napari-qrcode-barcode-scanner",
-    "version": "0.1.7",
+    "version": "0.1.8",
     "display_name": "QR Code & Barcode Scanner",
     "summary": "Scan QR codes and barcodes in napari: outline each code of an image layer and read its exact text, on your own machine.",
     "author": "Thibaut M\u00e9len, Nicolas Cella",
@@ -13608,6 +13612,7 @@
       "Bug Tracker, https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/issues"
     ],
     "pypi_versions": [
+      "0.1.8",
       "0.1.7",
       "0.1.6",
       "0.1.5",
