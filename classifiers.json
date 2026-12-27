@@ -6567,6 +6567,7 @@
     "napari-raiw": {
       "name": "napari-raiw",
       "pypi_versions": [
+        "0.1.1",
         "0.1.0"
       ]
     },
