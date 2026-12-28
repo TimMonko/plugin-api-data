@@ -2,18 +2,18 @@
   "url": "https://github.com/Luxendo/acquifer-napari",
   "activity": {
     "default_branch": "main",
-    "open_issues": 0,
-    "pull_requests": 0,
-    "forks": 0,
-    "stars": 0,
-    "watchers": 2,
+    "open_issues": 27,
+    "pull_requests": 3,
+    "forks": 12,
+    "stars": 25,
+    "watchers": 3,
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2024-02-21T10:18:12Z",
-      "message": "acquifer napari with dask utils from original acquifer-python",
-      "author_name": "Laurent Thomas",
-      "author_login": ""
+      "date": "2025-07-20T09:47:22Z",
+      "message": "Use correct tag to deploy docs (include v)",
+      "author_name": "Juan Nunez-Iglesias",
+      "author_login": "jni"
     }
   },
   "coverage": null

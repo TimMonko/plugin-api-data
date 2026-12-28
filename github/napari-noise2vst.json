@@ -2,18 +2,18 @@
   "url": "https://github.com/IbrahimaAlain/napari-noise2vst",
   "activity": {
     "default_branch": "main",
-    "open_issues": 0,
-    "pull_requests": 0,
-    "forks": 0,
-    "stars": 2,
-    "watchers": 0,
+    "open_issues": 14,
+    "pull_requests": 3,
+    "forks": 20,
+    "stars": 128,
+    "watchers": 7,
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2025-10-26T00:34:55Z",
-      "message": "Update README.md",
-      "author_name": "S\u00e9bastien Herbreteau",
-      "author_login": "sherbret"
+      "date": "2026-12-16T17:36:46Z",
+      "message": "README: remove nnInteractive_v2.1 from the model table",
+      "author_name": "Fabian Isensee",
+      "author_login": "FabianIsensee"
     }
   },
   "coverage": null

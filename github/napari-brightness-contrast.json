@@ -2,18 +2,18 @@
   "url": "https://github.com/haesleinhuepf/napari-brightness-contrast",
   "activity": {
     "default_branch": "main",
-    "open_issues": 2,
-    "pull_requests": 1,
+    "open_issues": 5,
+    "pull_requests": 0,
     "forks": 4,
-    "stars": 13,
+    "stars": 2,
     "watchers": 1,
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2025-05-01T17:41:29Z",
-      "message": "add hint for napari incompatibility",
-      "author_name": "Robert Haase",
-      "author_login": "haesleinhuepf"
+      "date": "2025-04-13T09:17:10Z",
+      "message": "Merge pull request #46 from LaboratoryOpticsBiosciences/compute_all_from_rgb",
+      "author_name": "Clement Caporal",
+      "author_login": "ClementCaporal"
     }
   },
   "coverage": {

@@ -2,18 +2,18 @@
   "url": "https://github.com/AndrewAnnex/napari-rioxarray",
   "activity": {
     "default_branch": "main",
-    "open_issues": 0,
+    "open_issues": 1,
     "pull_requests": 0,
-    "forks": 0,
-    "stars": 3,
+    "forks": 1,
+    "stars": 0,
     "watchers": 1,
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2022-09-01T02:18:46Z",
-      "message": "make image smaller",
-      "author_name": "Andrew Annex",
-      "author_login": "AndrewAnnex"
+      "date": "2026-09-08T20:57:32Z",
+      "message": "Merge isr_debug: flexible SPEC keyword parsing + a2scan support",
+      "author_name": "\u201cXYangXRay\u201d",
+      "author_login": ""
     }
   },
   "coverage": null

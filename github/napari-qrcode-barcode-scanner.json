@@ -2,7 +2,7 @@
   "url": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
   "activity": {
     "default_branch": "main",
-    "open_issues": 3,
+    "open_issues": 2,
     "pull_requests": 1,
     "forks": 1,
     "stars": 11,
@@ -10,8 +10,8 @@
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2026-12-26T22:54:06Z",
-      "message": "feat(report): say what the picture shows of each copy of a QR code (#602)",
+      "date": "2026-12-28T06:03:12Z",
+      "message": "docs(release): name every public package of 0.16.0 (#637)",
       "author_name": "Thibaut M\u00c9LEN",
       "author_login": "ThibautMelen"
     }
