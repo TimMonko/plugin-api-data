@@ -10,10 +10,10 @@
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2026-12-01T11:10:56Z",
-      "message": "Add DOI and napari hub badges, drop maintainer-only tooling",
-      "author_name": "N-Friederich",
-      "author_login": "N-Friederich"
+      "date": "2026-04-24T22:35:54Z",
+      "message": "Update _spectral.py",
+      "author_name": "Wulin Teo",
+      "author_login": "wulinteousa2-hash"
     }
   },
   "coverage": null
