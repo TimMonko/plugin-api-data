@@ -3,15 +3,15 @@
   "activity": {
     "default_branch": "main",
     "open_issues": 0,
-    "pull_requests": 2,
+    "pull_requests": 0,
     "forks": 1,
     "stars": 4,
     "watchers": 0,
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2026-12-28T00:38:58Z",
-      "message": "ci: share Qt software rendering across the Windows smoke test",
+      "date": "2026-12-30T10:49:18Z",
+      "message": "chore(release): prepare 1.0.0b15",
       "author_name": "HaamsRee",
       "author_login": "HaamsRee"
     }

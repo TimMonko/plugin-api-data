@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T12:48:10.257482+00:00",
+  "fetched": "2026-12-30T16:18:07.763836+00:00",
   "plugins": [
     "acquifer-napari",
     "affinder",
@@ -569,7 +569,6 @@
     "napari-simpleitk-image-processing",
     "napari-sketchpose",
     "napari-skimage",
-    "napari-skimage-regionprops",
     "napari-skopkit",
     "napari-smlmlab",
     "napari-solarized",
