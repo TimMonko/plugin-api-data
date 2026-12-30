@@ -49,7 +49,7 @@
     "provides_extra": [
       "all"
     ],
-    "release_url": "https://pypi.org/project/senoquant/1.0.0b15/",
+    "release_url": "https://pypi.org/project/senoquant/1.0.0b16/",
     "requires_dist": [
       "pip-system-certs>=5.3",
       "bioio>=3.2.0",
@@ -68,6 +68,8 @@
       "numpy<=1.26.4,>=1.23",
       "pandas>=2.0",
       "cellpose==4.0.8",
+      "torch==2.8.0",
+      "torchvision==0.23.0",
       "onnx>=1.16",
       "onnxruntime>=1.21.0; platform_system == \"Darwin\"",
       "onnxruntime-gpu<1.27,>=1.26; platform_system != \"Darwin\"",
@@ -107,6 +109,8 @@
       "numpy<=1.26.4,>=1.23; extra == \"all\"",
       "pandas>=2.0; extra == \"all\"",
       "cellpose==4.0.8; extra == \"all\"",
+      "torch==2.8.0; extra == \"all\"",
+      "torchvision==0.23.0; extra == \"all\"",
       "onnx>=1.16; extra == \"all\"",
       "onnxruntime>=1.21.0; platform_system == \"Darwin\" and extra == \"all\"",
       "onnxruntime-gpu<1.27,>=1.26; platform_system != \"Darwin\" and extra == \"all\"",
@@ -133,11 +137,11 @@
     ],
     "requires_python": ">=3.11",
     "summary": "napari plugin for spatial quantification of senescence markers in tissue imaging",
-    "version": "1.0.0b15",
+    "version": "1.0.0b16",
     "yanked": false,
     "yanked_reason": null
   },
-  "last_serial": 45974079,
+  "last_serial": 45991631,
   "ownership": {
     "organization": null,
     "roles": [
@@ -512,6 +516,32 @@
         "yanked_reason": null
       }
     ],
+    "1.0.0b16": [
+      {
+        "comment_text": null,
+        "core-metadata": {
+          "sha256": "2a847c37cacbd4259bfcf442873f4582a90668ea90e333a3c3130a0e5ab39144"
+        },
+        "digests": {
+          "blake2b_256": "f3c9f6876c7c922143e630d6c92908a69aa8fe2b0e49f8766f0151199133415e",
+          "md5": "dd36999615189f9fd23984e8ac135201",
+          "sha256": "bdbefcbc970e7845395e37cbaaddd1c6e2a717794328c45166bbfac270948d2b"
+        },
+        "downloads": -1,
+        "filename": "senoquant-1.0.0b16-py3-none-any.whl",
+        "has_sig": false,
+        "md5_digest": "dd36999615189f9fd23984e8ac135201",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.11",
+        "size": 550951,
+        "upload_time": "2026-12-30T17:24:52",
+        "upload_time_iso_8601": "2026-12-30T17:24:52.956386Z",
+        "url": "https://files.pythonhosted.org/packages/f3/c9/f6876c7c922143e630d6c92908a69aa8fe2b0e49f8766f0151199133415e/senoquant-1.0.0b16-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
     "1.0.0b2": [
       {
         "comment_text": null,
@@ -881,24 +911,24 @@
     {
       "comment_text": null,
       "core-metadata": {
-        "sha256": "207b682a2a58587d8c853f716aa4fac2af68ae9d662c7f42d4c45a3393c79463"
+        "sha256": "2a847c37cacbd4259bfcf442873f4582a90668ea90e333a3c3130a0e5ab39144"
       },
       "digests": {
-        "blake2b_256": "7f8ffd01cf88ddcb8e32937caa8ac628fd04c00eb31f98d22ac8600b20d1fa0b",
-        "md5": "a4412ebdfb6569095147ebc7f66a746f",
-        "sha256": "3646cdf6fc97796bb7f79a1d3f04ce004f53b03d5aa321654f5dc3b69598acd9"
+        "blake2b_256": "f3c9f6876c7c922143e630d6c92908a69aa8fe2b0e49f8766f0151199133415e",
+        "md5": "dd36999615189f9fd23984e8ac135201",
+        "sha256": "bdbefcbc970e7845395e37cbaaddd1c6e2a717794328c45166bbfac270948d2b"
       },
       "downloads": -1,
-      "filename": "senoquant-1.0.0b15-py3-none-any.whl",
+      "filename": "senoquant-1.0.0b16-py3-none-any.whl",
       "has_sig": false,
-      "md5_digest": "a4412ebdfb6569095147ebc7f66a746f",
+      "md5_digest": "dd36999615189f9fd23984e8ac135201",
       "packagetype": "bdist_wheel",
       "python_version": "py3",
       "requires_python": ">=3.11",
-      "size": 549442,
-      "upload_time": "2026-12-30T10:53:40",
-      "upload_time_iso_8601": "2026-12-30T10:53:40.384237Z",
-      "url": "https://files.pythonhosted.org/packages/7f/8f/fd01cf88ddcb8e32937caa8ac628fd04c00eb31f98d22ac8600b20d1fa0b/senoquant-1.0.0b15-py3-none-any.whl",
+      "size": 550951,
+      "upload_time": "2026-12-30T17:24:52",
+      "upload_time_iso_8601": "2026-12-30T17:24:52.956386Z",
+      "url": "https://files.pythonhosted.org/packages/f3/c9/f6876c7c922143e630d6c92908a69aa8fe2b0e49f8766f0151199133415e/senoquant-1.0.0b16-py3-none-any.whl",
       "yanked": false,
       "yanked_reason": null
     }

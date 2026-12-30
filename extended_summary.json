@@ -19489,7 +19489,7 @@
   {
     "normalized_name": "senoquant",
     "name": "senoquant",
-    "version": "1.0.0b15",
+    "version": "1.0.0b16",
     "display_name": "senoquant",
     "summary": "napari plugin for spatial quantification of senescence markers in tissue imaging",
     "author": "SenoQuant Contributors",
@@ -19502,6 +19502,7 @@
       "Bug Tracker, https://github.com/HaamsRee/senoquant/issues"
     ],
     "pypi_versions": [
+      "1.0.0b16",
       "1.0.0b15",
       "1.0.0b14",
       "1.0.0b13.post2",

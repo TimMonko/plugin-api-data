@@ -9572,6 +9572,7 @@
     "senoquant": {
       "name": "senoquant",
       "pypi_versions": [
+        "1.0.0b16",
         "1.0.0b15",
         "1.0.0b14",
         "1.0.0b13.post2",

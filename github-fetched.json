@@ -569,6 +569,7 @@
     "napari-simpleitk-image-processing",
     "napari-sketchpose",
     "napari-skimage",
+    "napari-skimage-regionprops",
     "napari-skopkit",
     "napari-smlmlab",
     "napari-solarized",
