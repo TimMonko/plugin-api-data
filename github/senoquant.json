@@ -10,8 +10,8 @@
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2026-12-30T10:49:18Z",
-      "message": "chore(release): prepare 1.0.0b15",
+      "date": "2026-12-30T17:14:02Z",
+      "message": "docs: simplify version tracking and installation guidance",
       "author_name": "HaamsRee",
       "author_login": "HaamsRee"
     }

@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T16:18:07.763836+00:00",
+  "fetched": "2026-12-31T16:31:32.559733+00:00",
   "plugins": [
     "acquifer-napari",
     "affinder",
@@ -325,6 +325,7 @@
     "napari-hello",
     "napari-help",
     "napari-hierarchical",
+    "napari-hierscope",
     "napari-himena",
     "napari-hippo",
     "napari-hough-circle-detector",
@@ -634,7 +635,6 @@
     "napari-turing",
     "napari-tyssue",
     "napari-ufish",
-    "napari-ui-tracer",
     "napari-umap",
     "napari-unet",
     "napari-unet-assistant",

@@ -2,16 +2,16 @@
   "url": "https://github.com/aganders3/bovista",
   "activity": {
     "default_branch": "main",
-    "open_issues": 2,
-    "pull_requests": 1,
+    "open_issues": 3,
+    "pull_requests": 3,
     "forks": 0,
-    "stars": 5,
+    "stars": 7,
     "watchers": 0,
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2026-12-30T14:53:37Z",
-      "message": "Clip visuals by any convex shape, instead of clip planes (#63)",
+      "date": "2026-12-31T13:50:06Z",
+      "message": "Release 0.1.0-alpha.3 (#85)",
       "author_name": "Ashley Anderson",
       "author_login": "aganders3"
     }
