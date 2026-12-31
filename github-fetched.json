@@ -635,6 +635,7 @@
     "napari-turing",
     "napari-tyssue",
     "napari-ufish",
+    "napari-ui-tracer",
     "napari-umap",
     "napari-unet",
     "napari-unet-assistant",
