@@ -10,8 +10,8 @@
     "is_archived": false,
     "open_runtime_vulnerability_alerts": 0,
     "last_commit": {
-      "date": "2026-12-31T06:31:50Z",
-      "message": "Add two-tier maintain.sh quality gate and Dependabot config",
+      "date": "2026-12-31T21:45:25Z",
+      "message": "Update README with PyPI install, badges, and author attribution",
       "author_name": "Victor Kuznetsov",
       "author_login": "wiltodelta"
     }

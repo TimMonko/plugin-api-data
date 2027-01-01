@@ -1,5 +1,5 @@
 {
-  "refreshed": "2026-12-31T16:31:26.293689+00:00",
+  "refreshed": "2027-01-01T22:21:55.438480+00:00",
   "packages": {
     "acquifer-napari": {
       "name": "acquifer-napari",
@@ -1517,6 +1517,14 @@
         "jo-mueller",
         "joshmoore",
         "will-moore"
+      ],
+      "teams": []
+    },
+    "napari-ome-zarr-navigator": {
+      "name": "napari-ome-zarr-navigator",
+      "maintainers": [
+        "imagejan",
+        "jluethi"
       ],
       "teams": []
     },

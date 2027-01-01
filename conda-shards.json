@@ -581,6 +581,9 @@
     "napari-ome-zarr": {
       "noarch": "d4e403ab475d97bdde1cbe78e20a4242b8749fcb506355b2ea78c77ccc651180"
     },
+    "napari-ome-zarr-navigator": {
+      "noarch": "ff78c88fee7277517c6b98567c86bfd1b66abec3d7594f5c6a5f277c68be7f41"
+    },
     "napari-omero": {
       "noarch": "8652d8ba5961373a91207bb848c4ebeb1dc276a1d55d60bee45e13a0fcda85cc"
     },
