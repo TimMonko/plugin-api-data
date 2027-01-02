@@ -89,6 +89,7 @@
     "iacs-ipac-reader",
     "ilastik-napari",
     "image-composer",
+    "image-part-selecter",
     "imaxt-multiscale-plugin",
     "in-silico-fate-mapping",
     "iterseg",

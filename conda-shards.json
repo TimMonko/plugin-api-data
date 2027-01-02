@@ -582,7 +582,7 @@
       "noarch": "d4e403ab475d97bdde1cbe78e20a4242b8749fcb506355b2ea78c77ccc651180"
     },
     "napari-ome-zarr-navigator": {
-      "noarch": "ff78c88fee7277517c6b98567c86bfd1b66abec3d7594f5c6a5f277c68be7f41"
+      "noarch": "7f4a20a07ec564895b7fb52a08c3d3eeb75e86c30370932249448bb064549239"
     },
     "napari-omero": {
       "noarch": "8652d8ba5961373a91207bb848c4ebeb1dc276a1d55d60bee45e13a0fcda85cc"
@@ -687,7 +687,7 @@
       "noarch": "8425300f012b01b024dc649cb1496dc124cdcbd0c8d04bc051c03beaf1cb9c8b"
     },
     "napari-sam4is": {
-      "noarch": "9337916415f02895126058e7a434ae57d0aa2c3c9d98e725b744048da5f14b5e"
+      "noarch": "0006057c63c6ebc5401af15da777df97032434b4ab7a4d7f1b129aa780a5003f"
     },
     "napari-sc3d-viewer": {
       "noarch": "87aee0b77510b6dfb57720b40ff2b2b49c662c0219452d445a3d1aa24627f2a8"
